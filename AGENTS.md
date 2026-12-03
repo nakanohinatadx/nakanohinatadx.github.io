@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository is a static GitHub Pages site with a dashboard and six feature pages. It has no server-side runtime or build step.
+This repository is a static GitHub Pages site with a dashboard and seven feature pages. It has no server-side runtime or build step.
 
 ## Pages and supported features
 
@@ -60,6 +60,13 @@ The local database updater is a local tool, not a GitHub writer or a page in the
 local_taiwan_store_db_update.html
 ```
 
+The Banana Gourmet page loads the local 2026 TBS episode catalog, filters records by the show's project/theme, month, and text, and displays provisional address geocodes on Leaflet/OpenStreetMap. It links each record back to its TBS episode and offers an OpenStreetMap search link. Geocoding results and suggested OSM tags are research metadata only; they do not verify a business or create/edit OSM data.
+
+```text
+08_banana_gourmetmap.html
+dB/banana_gourmet_2026.json
+```
+
 ## Data and dependencies
 
 The Japan camera map database is:
@@ -76,6 +83,14 @@ The Taiwan store database is:
 dB/taiwan_store_db.json
 ```
 
+The 2026 Banana Gourmet catalog is:
+
+```text
+dB/banana_gourmet_2026.json
+```
+
+It contains the published 2026 episode index and detail text, project/theme labels, featured place references, TBS source URLs, published addresses, candidate OSM tags, and optional Nominatim coordinate candidates. Keep source and coordinate attribution with the data. A coordinate candidate is not a confirmed shop match; never treat the candidate OSM element ID as the shop's OSM ID without manual verification.
+
 It uses schema version 1 with a `records` array. Each record has an `id`, `recordedAt`, a `location` object (`latitude`, `longitude`, `accuracyMeters`, `positionAdjusted`), and a `category` object (`level1Id`, `level1Label`, `level2Id`, `level2Label`). Optional `isSample: true` marks synthetic demo rows; keep those visibly identified and do not present them as real observations. The EmailJS value row order is `id`, `recordedAt`, `latitude`, `longitude`, `accuracyMeters`, `positionAdjusted`, `level1Id`, `level1Label`, `level2Id`, `level2Label`. Preserve this order when handling returned rows. Category IDs A-H and A.1-H.3 are stable; labels must agree with the selected IDs.
 
 The store database is served publicly by GitHub Pages. Do not put credentials or data intended to be private in this file. The local updater produces a replacement download; it does not publish changes until the JSON is committed and pushed. Keep the database path's exact capitalization in the repository and pages 05/06 fetch paths.
@@ -91,6 +106,7 @@ The data path is case-sensitive on GitHub Pages. Preserve the exact spelling sho
 - Keep the page 05/06 dashboard links, `dB/taiwan_store_db.json` schema, page 05/06 fetch logic, and local updater's parser/editor/serializer in sync when changing shared-store data.
 - Keep page 05 markers sourced from each record's `location` and category icon sourced from `category.level1Id`. Preserve the OSM attribution.
 - Keep page 06 route points sourced from the selected database records and preserve its OSM attribution. It uses an external, best-effort driving router; do not imply offline or guaranteed routing.
+- Keep the Banana Gourmet page's relative path to `dB/banana_gourmet_2026.json`, TBS source links, and OpenStreetMap/Nominatim attribution in sync with the catalog. Keep candidate geocodes distinct from verified OSM features.
 - Keep EmailJS row import deduplicated by record ID. The local updater may explicitly edit or delete records, but all CRUD changes must remain local until the exported JSON is pushed. Never add automatic browser-to-GitHub writes or embed a GitHub credential in these static pages.
 - Store database rows are public once pushed to GitHub Pages. Do not use this flow for private locations or credentials.
 - Keep the Taiwan page's existing English/Traditional Chinese content and the Japan page's Japanese interface unless a requested change calls for translation.

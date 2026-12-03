@@ -1,0 +1,3912 @@
+{
+  "schemaVersion": 1,
+  "catalog": "Banana Gourmet Map 2026",
+  "program": "バナナマンの早起きせっかくグルメ！！",
+  "year": 2026,
+  "source": {
+    "archiveUrl": "https://www.tbs.co.jp/sekkaku-h/archive/2026.html",
+    "publisher": "TBS Television",
+    "retrievedAt": "2026-12-03T12:20:17Z"
+  },
+  "osmUsage": "OSM candidate tags and Nominatim coordinates are research metadata only. Verify each place and follow OpenStreetMap attribution and licensing before reuse; this catalog does not edit OSM.",
+  "episodes": [
+    {
+      "id": "202611291",
+      "date": "2026-11-29",
+      "listingDate": "11月29日",
+      "title": "せっかくこんな朝ごはん食べられる人に私はなりたいグルメ",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611291/",
+      "projectLabel": "せっかくこんな朝ごはん食べられる人に私はなりたいグルメ",
+      "projectId": "project-e27ae6354e",
+      "featuredItems": [
+        "さばの煮付け 750円",
+        "ご飯 200円",
+        "味噌汁 50円",
+        "おかず 100円～",
+        "しらすねぎオムレツ（納豆入り） 1,400円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202611221",
+      "date": "2026-11-22",
+      "listingDate": "11月22日",
+      "title": "せっかく品評会グルメ",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611221/",
+      "projectLabel": "せっかく品評会グルメ",
+      "projectId": "project-1f85d08d4d",
+      "featuredItems": [
+        "「八色しいたけの天ぷら」",
+        "「八代生姜のしょうがご飯」",
+        "「サマーレッド」"
+      ],
+      "recordCount": 0
+    },
+    {
+      "id": "202611151",
+      "date": "2026-11-15",
+      "listingDate": "11月15日",
+      "title": "せっかく通な路地裏グルメ",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611151/",
+      "projectLabel": "せっかく通な路地裏グルメ",
+      "projectId": "project-4133cae983",
+      "featuredItems": [
+        "豚しょうが焼き 1,100円",
+        "アジたたき定食 1,300円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202611011",
+      "date": "2026-11-01",
+      "listingDate": "11月1日",
+      "title": "『せっかく喫茶店のモーニング』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611011/",
+      "projectLabel": "せっかく喫茶店のモーニング",
+      "projectId": "project-77539a125e",
+      "featuredItems": [
+        "『せっかく喫茶店のモーニング』",
+        "ロースハムカツ 980円",
+        "厚焼たまごサンドセット 1100円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202610251",
+      "date": "2026-10-25",
+      "listingDate": "10月25日",
+      "title": "魅力的に町中華を紹介！ 「せっかく少林少女グルメ」",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610251/",
+      "projectLabel": "せっかく少林少女グルメ",
+      "projectId": "project-bef50381c5",
+      "featuredItems": [
+        "「せっかく少林少女グルメ」",
+        "地元民の胃袋をつかむ味「中華 開拓」",
+        "肉ニラ炒め 850円（ごはん 300円）",
+        "味噌タンメン 800円",
+        "チャー麺 750円",
+        "創業60年！店主1人で守り続ける味「中華料理 一番」",
+        "ラーメンチャーハンセット 1,100円",
+        "カレーライス 1,000円",
+        "レバニラ 1,100円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202610181",
+      "date": "2026-10-18",
+      "listingDate": "10月18日",
+      "title": "『せっかく通な路地裏グルメ』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610181/",
+      "projectLabel": "せっかく通な路地裏グルメ",
+      "projectId": "project-4133cae983",
+      "featuredItems": [
+        "『せっかく通な路地裏グルメ』",
+        "絶品鳥料理が人気の老舗『別亭 鳥茶屋』",
+        "鳥すき丼 1,640円",
+        "優しいおふくろの味『家めし殊衆 豊輝』",
+        "おばんざい定食 1,800円 ※1日3食限定"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202610041",
+      "date": "2026-10-04",
+      "listingDate": "10月4日",
+      "title": "朝の生放送終わりにすぐ行ける都内の絶品ランチをご提案！ せっかく設楽の充実グルメライフシミュレーション",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/",
+      "projectLabel": "せっかく設楽の充実グルメライフシミュレーション",
+      "projectId": "project-0f372950d9",
+      "featuredItems": [
+        "おつまみ・珍味専門店「Hotaru no Hikari」",
+        "五分刈りの旦那 270円",
+        "創業108年！歴史ある自家焙煎「松屋珈琲店」",
+        "フジクリーミーのカフェオレ 450円",
+        "創業95年！うなぎと天ぷらの老舗「光村」",
+        "活あなご重 2,200円",
+        "バリエーション豊富！「MAHIRO COFFEE ROASTERY」",
+        "ネパールラム 800円",
+        "創業60年！寿司職人の目利きが光る「魚玉」",
+        "スペシャル海鮮丼 1,500円",
+        "古民家の駄菓子屋さん「坂の上の駄菓子屋さん ひまわり」"
+      ],
+      "recordCount": 6
+    },
+    {
+      "id": "202609271",
+      "date": "2026-09-27",
+      "listingDate": "9月27日",
+      "title": "せっかくこんな朝ごはん食べられる人に私はなりたいグルメ",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609271/",
+      "projectLabel": "せっかくこんな朝ごはん食べられる人に私はなりたいグルメ",
+      "projectId": "project-e27ae6354e",
+      "featuredItems": [
+        "創業59年！姉弟で守り続ける味『みたけ食堂』",
+        "サバみそ煮 350円",
+        "ライス（並） 300円",
+        "みそ汁 100円",
+        "おかず 70円～",
+        "アットホームな朝食専門店『かつみの朝めし』",
+        "雲仙ハムエッグ定食 1,400円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202609201",
+      "date": "2026-09-20",
+      "listingDate": "9月20日",
+      "title": "1日のスタートをより優雅に彩る！ 『せっかく喫茶店のモーニング』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609201/",
+      "projectLabel": "せっかく喫茶店のモーニング",
+      "projectId": "project-77539a125e",
+      "featuredItems": [
+        "『せっかく喫茶店のモーニング』",
+        "創業38年！憩いの空間「ブラウン喫茶デルコッファー」",
+        "チーズドッグ コーヒー630円＋チーズドッグ480円",
+        "癒やしのオシャレ空間「喫茶マカボイ」",
+        "スペシャルモーニングセット 750円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202609131",
+      "date": "2026-09-13",
+      "listingDate": "9月13日",
+      "title": "新企画 せっかく通な路地裏グルメ",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609131/",
+      "projectLabel": "せっかく通な路地裏グルメ",
+      "projectId": "project-4133cae983",
+      "featuredItems": [
+        "築100年の蔵をリノベーション『喫茶 蔵』",
+        "ホットサンド 1,000円",
+        "近江牛を使用したすき焼き店『米久』",
+        "とりたま 1,500円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202608301",
+      "date": "2026-08-30",
+      "listingDate": "8月30日",
+      "title": "朝の生放送終わりにすぐ行ける都内の絶品ランチをご提案！ 【せっかく設楽のグルメライフシミュレーション】",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/",
+      "projectLabel": "【せっかく設楽のグルメライフシミュレーション】",
+      "projectId": "project-bbb60f2179",
+      "featuredItems": [
+        "創業138年 豆菓子専門店「麻布川越屋」",
+        "落花糖 324円",
+        "創業338年の醤油蔵が直営「新橋 柴沼」",
+        "日替わり定食 唐揚げ 1,400円",
+        "サラリーマン憩いの喫茶店「珈琲大使館」",
+        "ACCジュース 600円",
+        "南フランスの老舗パティスリー「La maison JOUVAUD」",
+        "ジュレギフト 5個入り 2,268円",
+        "鮮魚店の奥でいただく絶品定食「福田屋」",
+        "刺身盛り合せ定食 1,400円"
+      ],
+      "recordCount": 5
+    },
+    {
+      "id": "202608231",
+      "date": "2026-08-23",
+      "listingDate": "8月23日",
+      "title": "全国の宿が設楽さんに朝ごはんをアピール！ せっかく宿の朝ごはん",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608231/",
+      "projectLabel": "せっかく宿の朝ごはん",
+      "projectId": "project-07da4a4d9e",
+      "featuredItems": [
+        "創業90年！洗練された温泉宿「ふきや」",
+        "・アジの干物",
+        "・3品盛（イカの塩辛・明太子・めかぶ）",
+        "・出汁巻き玉子",
+        "・自家製豆腐",
+        "・お造り",
+        "・海苔"
+      ],
+      "recordCount": 1
+    },
+    {
+      "id": "202608091",
+      "date": "2026-08-09",
+      "listingDate": "8月9日",
+      "title": "魅力的に町中華を紹介！ 「せっかく少林少女グルメ」",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608091/",
+      "projectLabel": "せっかく少林少女グルメ",
+      "projectId": "project-bef50381c5",
+      "featuredItems": [
+        "「せっかく少林少女グルメ」",
+        "創業63年！洋食も楽しめる町中華「かねだ」",
+        "モヤシソバ 1,000円",
+        "オムライス 1,150円",
+        "肉ニラ炒め 950円",
+        "地元の幅広い層から愛されている町中華「芳葉」",
+        "五目うま煮そば 900円",
+        "回鍋肉 850円",
+        "富士山チャーハン（豆腐うま煮） 1,000円"
+      ],
+      "recordCount": 0
+    },
+    {
+      "id": "202608021",
+      "date": "2026-08-02",
+      "listingDate": "8月2日",
+      "title": "せっかくこんな朝ごはん食べられる人に私はなりたいグルメ",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608021/",
+      "projectLabel": "せっかくこんな朝ごはん食べられる人に私はなりたいグルメ",
+      "projectId": "project-e27ae6354e",
+      "featuredItems": [
+        "創業48年！！昔ながらの大衆食堂『味安』",
+        "さば焼定食 1,100円",
+        "焼のり 210円",
+        "目利きのプロたちも通うそば処『長生庵』",
+        "9種のおかずの朝定食 1,250円"
+      ],
+      "recordCount": 0
+    },
+    {
+      "id": "202607191",
+      "date": "2026-07-19",
+      "listingDate": "7月19日",
+      "title": "朝の生放送終わりにすぐ行ける都内の絶品ランチをご提案！ 【せっかく設楽のグルメライフシミュレーション】",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/",
+      "projectLabel": "【せっかく設楽のグルメライフシミュレーション】",
+      "projectId": "project-bbb60f2179",
+      "featuredItems": [
+        "漬け魚専門店「築地 漬け亭」",
+        "真あじ漬丼の具 600円",
+        "創業100年越え！築地で最古の佃煮専門店「築地 江戸一」",
+        "ゆず塩ほたて 600円",
+        "魚が自慢！地元民に愛される定食屋「多け乃」",
+        "てんぷら定食 1300円",
+        "築地で最も古い喫茶店「喫茶マコ」",
+        "ママの特製 秘伝スタミナジュース 700円",
+        "新進気鋭のスイーツショップ「Artisan Lien」",
+        "ショコラテリーヌ 4,320円",
+        "アメリカンな雰囲気のバーガーショップ！「ゴリゴリバーガー」",
+        "チリビーンズバーガー 1,800円"
+      ],
+      "recordCount": 6
+    },
+    {
+      "id": "202607121",
+      "date": "2026-07-12",
+      "listingDate": "7月12日",
+      "title": "全国の宿が設楽さんに朝ごはんをアピール！せっかく宿の朝ごはん",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607121/",
+      "projectLabel": "全国の宿が設楽さんに朝ごはんをアピール！せっかく宿の朝ごはん",
+      "projectId": "project-1cb4629dea",
+      "featuredItems": [
+        "創業71年！趣深い、サービス豊富な温泉宿！「旅館たにがわ」",
+        "・鮎の一夜干し",
+        "・豚の角煮",
+        "・オクラとモロヘイヤのお浸し"
+      ],
+      "recordCount": 1
+    },
+    {
+      "id": "202607051",
+      "date": "2026-07-05",
+      "listingDate": "7月5日",
+      "title": "1日のスタートをより優雅に彩る！ 『せっかく喫茶店のモーニング』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607051/",
+      "projectLabel": "せっかく喫茶店のモーニング",
+      "projectId": "project-77539a125e",
+      "featuredItems": [
+        "『せっかく喫茶店のモーニング』",
+        "創業57年のレトロ喫茶「蘭蝶」",
+        "焼き魚定食 950円 ※7月中に値段変更予定",
+        "著名人が通った「茶房 武蔵野文庫」",
+        "ホットサンド 350円 ※1日10食限定"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202606211",
+      "date": "2026-06-21",
+      "listingDate": "6月21日",
+      "title": "町のお蕎麦屋さんを超魅力的にお届け！ 『せっかくスムーズ・クリミナル尺八グルメ』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202606211/",
+      "projectLabel": "せっかくスムーズ・クリミナル尺八グルメ",
+      "projectId": "project-0c820fb4ad",
+      "featuredItems": [
+        "『せっかくスムーズ・クリミナル尺八グルメ』",
+        "創業54年！家族一丸となって味を守り続ける「大村庵」",
+        "カツ丼セット 1,300円",
+        "あげもちカレー南蛮 1,250円",
+        "こしょうそば 1,000円",
+        "そば好きが集う下町の名店「そば処 㐂のした」",
+        "せいろ 935円",
+        "茶わんカレー 660円",
+        "天丼 1,980円",
+        "たぬき 990円",
+        "ミニ煮豚丼 770円"
+      ],
+      "recordCount": 0
+    },
+    {
+      "id": "202606071",
+      "date": "2026-06-07",
+      "listingDate": "6月7日",
+      "title": "魅力的に町中華を紹介！「せっかく少林少女グルメ」",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202606071/",
+      "projectLabel": "魅力的に町中華を紹介！「せっかく少林少女グルメ",
+      "projectId": "project-1e828e9015",
+      "featuredItems": [
+        "魅力的に町中華を紹介！「せっかく少林少女グルメ」",
+        "八王子市民の胃袋を掴む町中華「大進亭」",
+        "酢豚定食 1,400円",
+        "焼肉丼＋小みそラーメン 1,650円",
+        "回鍋肉定食 1,400円",
+        "長年通う常連も多い地元で愛される町中華「ひろし」",
+        "半チャンラーメン 980円",
+        "オムライス 700円",
+        "五目あんかけ焼きそば 1,200円"
+      ],
+      "recordCount": 0
+    },
+    {
+      "id": "202605311",
+      "date": "2026-05-31",
+      "listingDate": "5月31日",
+      "title": "実は今が旬真っ最中！全国に潜む未だ知られざる極上海藻を堪能！",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202605311/",
+      "projectLabel": "実は今が旬真っ最中！全国に潜む未だ知られざる極上海藻を堪能！",
+      "projectId": "project-15f4754b71",
+      "featuredItems": [
+        "「カジメ」の粕汁",
+        "「ボウズゴロシ」の天ぷら"
+      ],
+      "recordCount": 0
+    },
+    {
+      "id": "202605241",
+      "date": "2026-05-24",
+      "listingDate": "5月24日",
+      "title": "1日のスタートをより優雅に彩る！ 『せっかく喫茶店のモーニング』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202605241/",
+      "projectLabel": "せっかく喫茶店のモーニング",
+      "projectId": "project-77539a125e",
+      "featuredItems": [
+        "『せっかく喫茶店のモーニング』",
+        "創業74年の老舗「喫茶げるぼあ」",
+        "モーニングBセット 800円",
+        "門前町で46年続く純喫茶「蜜蜂」",
+        "厚切りシナモンバナナトースト コーヒー代＋200円"
+      ],
+      "recordCount": 0
+    },
+    {
+      "id": "202605101",
+      "date": "2026-05-10",
+      "listingDate": "5月10日",
+      "title": "これぞ朝ごはん！旨みたっぷり極上干物を大満喫！",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202605101/",
+      "projectLabel": "【せっかく干物グルメ】生干しししゃも",
+      "projectId": "project-a822c82fe7",
+      "featuredItems": [
+        "生干しししゃも 大オス10尾 2,000円",
+        "5Lメス10尾 2,300円",
+        "干し肉 200g 1,500円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202605031",
+      "date": "2026-05-03",
+      "listingDate": "5月3日",
+      "title": "現代に受け継ぐ！歴史を築いた殿様が愛した極上グルメ",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202605031/",
+      "projectLabel": "【せっかく殿様の寵愛グルメ】ぬか炊き",
+      "projectId": "project-8bfd158d86",
+      "featuredItems": [],
+      "recordCount": 0
+    },
+    {
+      "id": "202604261",
+      "date": "2026-04-26",
+      "listingDate": "4月26日",
+      "title": "甘さと塩っぱさが織りなすハーモニーを一度に楽しめるグルメを大満喫！ 『せっかく甘＆塩っぱグルメ』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202604261/",
+      "projectLabel": "せっかく甘＆塩っぱグルメ",
+      "projectId": "project-c905cc6f5d",
+      "featuredItems": [
+        "『せっかく甘＆塩っぱグルメ』",
+        "シーラカンス モナカ／6個入（簡易箱入）袋付 2,350円",
+        "ピーナッツチーズサンド 1,300円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202604191",
+      "date": "2026-04-19",
+      "listingDate": "4月19日",
+      "title": "全国の生産者さんオススメ！今すぐ食べるべき旬食材を堪能！ 『せっかく今すぐグルメ』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202604191/",
+      "projectLabel": "せっかく今すぐグルメ",
+      "projectId": "project-ff0493e216",
+      "featuredItems": [
+        "『せっかく今すぐグルメ』",
+        "「そら豆」の豆ご飯",
+        "「濃紅みつキャロット」の天ぷら"
+      ],
+      "recordCount": 0
+    },
+    {
+      "id": "202604051",
+      "date": "2026-04-05",
+      "listingDate": "4月5日",
+      "title": "全国の味噌蔵さんオススメ！木桶で作られた絶品味噌を堪能！ 『せっかく木桶味噌グルメ』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202604051/",
+      "projectLabel": "せっかく木桶味噌グルメ",
+      "projectId": "project-971a4a5ac1",
+      "featuredItems": [
+        "『せっかく木桶味噌グルメ』",
+        "「九重高原みそ」の地鶏の煮っころがし",
+        "「特選おわら風の盆みそ」の里芋のこごし焼き",
+        "「日本ノとろみそ」の焼き味噌の湯漬け"
+      ],
+      "recordCount": 0
+    },
+    {
+      "id": "202603291",
+      "date": "2026-03-29",
+      "listingDate": "3月29日",
+      "title": "春到来！絶品ワンハンドグルメで花見を大満喫！",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603291/",
+      "projectLabel": "【せっかく花見のワンハンドグルメ】焼竹の子",
+      "projectId": "project-a96e876543",
+      "featuredItems": [
+        "焼竹の子 500円",
+        "ジャンボおでん 200円",
+        "とり餅コッコちゃん 500円"
+      ],
+      "recordCount": 3
+    },
+    {
+      "id": "202603221",
+      "date": "2026-03-22",
+      "listingDate": "3月22日",
+      "title": "1日のスタートをより優雅に彩る！ 『せっかく喫茶店のモーニング』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603221/",
+      "projectLabel": "せっかく喫茶店のモーニング",
+      "projectId": "project-77539a125e",
+      "featuredItems": [
+        "『せっかく喫茶店のモーニング』",
+        "創業45年のレトロ喫茶「はまゆう」",
+        "モーニング 700円",
+        "半世紀以上続く純喫茶「ダンケ」",
+        "チーズトースト 720円"
+      ],
+      "recordCount": 0
+    },
+    {
+      "id": "202603151",
+      "date": "2026-03-15",
+      "listingDate": "3月15日",
+      "title": "全国から厳選！極上の粕漬けグルメを大満喫！",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603151/",
+      "projectLabel": "【せっかく粕漬けグルメ】ヒラメ豊盃粕漬け",
+      "projectId": "project-52159f50a4",
+      "featuredItems": [
+        "ヒラメ豊盃粕漬け 960円",
+        "いいだこ京粕漬 648円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202603081",
+      "date": "2026-03-08",
+      "listingDate": "3月8日",
+      "title": "全国のご当地焼肉のタレを大満喫！おうちグルメが楽しくなる！ 【せっかく焼肉のタレ】",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603081/",
+      "projectLabel": "【せっかく焼肉のタレ】",
+      "projectId": "project-d3331c1191",
+      "featuredItems": [
+        "【鹿児島県民専用やきにくのたれ】680円",
+        "【よろず赤みそだれ】518円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202603011",
+      "date": "2026-03-01",
+      "listingDate": "3月1日",
+      "title": "全国から厳選！雪の中で育つ極上食材グルメを大満喫！ 『せっかく雪の中から‘26冬』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603011/",
+      "projectLabel": "せっかく雪の中から‘26冬",
+      "projectId": "project-20af1d3274",
+      "featuredItems": [
+        "『せっかく雪の中から‘26冬』",
+        "「匠の高原ほうれん草」のしゃぶしゃぶ",
+        "「雪室熟成佐渡銀鮭」の竜田揚げ"
+      ],
+      "recordCount": 0
+    },
+    {
+      "id": "202602221",
+      "date": "2026-02-22",
+      "listingDate": "2月22日",
+      "title": "出汁がたっぷり染み込んだ極上グルメを堪能！ 「せっかく染みてるグルメ」",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202602221/",
+      "projectLabel": "せっかく染みてるグルメ",
+      "projectId": "project-23539d357a",
+      "featuredItems": [
+        "「せっかく染みてるグルメ」",
+        "【地元で63年愛され続ける「かとりや」】",
+        "煮込み 570円",
+        "【料理の鉄人の右腕が営む人気大衆割烹「車屋」】",
+        "ぶり大根 1045円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202602011",
+      "date": "2026-02-01",
+      "listingDate": "2月1日",
+      "title": "品評会で頂点に輝いた食材を生産者さんオススメの食べ方で堪能！ 『せっかく品評会グルメ』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202602011/",
+      "projectLabel": "せっかく品評会グルメ",
+      "projectId": "project-1f85d08d4d",
+      "featuredItems": [
+        "『せっかく品評会グルメ』",
+        "「ほんやまじねんじょのとろろ汁」",
+        "「特選よせとうふの揚げ出し豆腐」",
+        "「鹿児島きんかん いりき」"
+      ],
+      "recordCount": 0
+    },
+    {
+      "id": "202601251",
+      "date": "2026-01-25",
+      "listingDate": "1月25日",
+      "title": "全国の未だ知られざる極上まんを大満喫！ 『せっかくまん』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601251/",
+      "projectLabel": "せっかくまん",
+      "projectId": "project-ee209d173f",
+      "featuredItems": [
+        "『せっかくまん』",
+        "和牛肉まん 388円",
+        "カレー肉まん 300円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202601181",
+      "date": "2026-01-18",
+      "listingDate": "1月18日",
+      "title": "みんなで食べたい！全国の絶品汁物を大満喫！",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601181/",
+      "projectLabel": "【せっかくみんなで囲む汁】どんがら汁",
+      "projectId": "project-e796570b5f",
+      "featuredItems": [],
+      "recordCount": 3
+    },
+    {
+      "id": "202601111",
+      "date": "2026-01-11",
+      "listingDate": "1月11日",
+      "title": "甘さと塩っぱさが織りなすハーモニーを一度に楽しめるグルメを大満喫！ 『せっかく甘＆塩っぱグルメ』",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601111/",
+      "projectLabel": "せっかく甘＆塩っぱグルメ",
+      "projectId": "project-c905cc6f5d",
+      "featuredItems": [
+        "『せっかく甘＆塩っぱグルメ』",
+        "厚切りベーコン＆じゅわっとメイプル 590円",
+        "カヤトーストセット 950円"
+      ],
+      "recordCount": 2
+    },
+    {
+      "id": "202601011",
+      "date": "2026-01-01",
+      "listingDate": "1月1日",
+      "title": "人気初詣スポットの3か所の絶品グルメをお届け",
+      "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+      "projectLabel": "人気初詣スポットの3か所の絶品グルメをお届け",
+      "projectId": "project-04d22a3eb5",
+      "featuredItems": [
+        "①成田山新勝寺の初詣で是非とも味わいたい「駿河屋」",
+        "【うな重】6,600円",
+        "②成田山新勝寺の初詣で是非とも味わいたい「甘味処三芳家」",
+        "【ピーナッツあべかわもち】1,200円",
+        "③成田山新勝寺の初詣で是非とも味わいたい「手打ちそば大黒屋」",
+        "【蕎麦屋が作る渾身のカレーパン】300円",
+        "④成田山新勝寺の初詣で是非とも味わいたい「鍋屋源五右衛門」",
+        "【豚ロースの酒粕漬け】1,140円 ※1パック2枚入り",
+        "⑤成田山新勝寺の初詣で是非とも味わいたい「川村佐平治商店」",
+        "【鉄砲不動漬け】750円 ※中辛1本入り",
+        "①日光東照宮の初詣で是非とも味わいたい「本家やまびこ」",
+        "【ゆばそば】1,100円",
+        "②日光東照宮の初詣で是非とも味わいたい「山内茶寮 大光坊」",
+        "【饅頭ぜんざい】1,320円",
+        "③日光東照宮の初詣で是非とも味わいたい「日光宮前だんご」",
+        "【宮前だんご】500円",
+        "④日光東照宮の初詣で是非とも味わいたい「西洋料理 明治の館」",
+        "【ビーフシチュー】2,700円",
+        "⑤日光東照宮の初詣で是非とも味わいたい「綿半 大通り店」",
+        "【竹川包煉羊羹】2,700円",
+        "①柴又帝釈天の初詣で是非とも味わいたい「三河屋」",
+        "【肉入り焼きそば】500円",
+        "②柴又帝釈天の初詣で是非とも味わいたい「川千家」",
+        "【えび天重】2,800円",
+        "③柴又帝釈天の初詣で是非とも味わいたい「門前とらや」",
+        "【ラーメン】800円",
+        "④柴又帝釈天の初詣で是非とも味わいたい「亀家本舗」",
+        "【草団子12粒】650円 ※冷凍",
+        "⑤柴又帝釈天の初詣で是非とも味わいたい「柴又丸仁」",
+        "【瑞松50】5,400円"
+      ],
+      "recordCount": 15
+    }
+  ],
+  "records": [
+    {
+      "id": "202611291-01",
+      "name": "︎丸一食堂",
+      "nameJa": "︎丸一食堂",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-e27ae6354e",
+        "label": "せっかくこんな朝ごはん食べられる人に私はなりたいグルメ"
+      },
+      "episode": {
+        "id": "202611291",
+        "date": "2026-11-29",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611291/"
+      },
+      "address": "神奈川県川崎市川崎区⼤島3-17-9",
+      "featuredText": [
+        "さばの煮付け 750円",
+        "ご飯 200円",
+        "味噌汁 50円",
+        "おかず 100円～"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎丸一食堂",
+          "amenity": "restaurant",
+          "addr:full": "神奈川県川崎市川崎区⼤島3-17-9",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611291/",
+          "date": "2026-11-29"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202611291-02",
+      "name": "︎朝ごはん",
+      "nameJa": "︎朝ごはん",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-e27ae6354e",
+        "label": "せっかくこんな朝ごはん食べられる人に私はなりたいグルメ"
+      },
+      "episode": {
+        "id": "202611291",
+        "date": "2026-11-29",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611291/"
+      },
+      "address": "神奈川県鎌倉市小町2-10-10",
+      "featuredText": [
+        "しらすねぎオムレツ（納豆入り） 1,400円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎朝ごはん",
+          "addr:full": "神奈川県鎌倉市小町2-10-10",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611291/",
+          "date": "2026-11-29"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202611151-01",
+      "name": "︎つきじ 雄太",
+      "nameJa": "︎つきじ 雄太",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-4133cae983",
+        "label": "せっかく通な路地裏グルメ"
+      },
+      "episode": {
+        "id": "202611151",
+        "date": "2026-11-15",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611151/"
+      },
+      "address": "東京都中央区築地6-12-10",
+      "featuredText": [
+        "豚しょうが焼き 1,100円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎つきじ 雄太",
+          "addr:full": "東京都中央区築地6-12-10",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611151/",
+          "date": "2026-11-15"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202611151-02",
+      "name": "︎旨味 游",
+      "nameJa": "︎旨味 游",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-4133cae983",
+        "label": "せっかく通な路地裏グルメ"
+      },
+      "episode": {
+        "id": "202611151",
+        "date": "2026-11-15",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611151/"
+      },
+      "address": "東京都港区南青山3-2-4 セントラル青山NO.6 2F",
+      "featuredText": [
+        "アジたたき定食 1,300円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎旨味 游",
+          "addr:full": "東京都港区南青山3-2-4 セントラル青山NO.6 2F",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611151/",
+          "date": "2026-11-15"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202611011-01",
+      "name": "︎喫茶 ボタン",
+      "nameJa": "︎喫茶 ボタン",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-77539a125e",
+        "label": "せっかく喫茶店のモーニング"
+      },
+      "episode": {
+        "id": "202611011",
+        "date": "2026-11-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611011/"
+      },
+      "address": "東京都練馬区北町2-39-2",
+      "featuredText": [
+        "『せっかく喫茶店のモーニング』",
+        "ロースハムカツ 980円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎喫茶 ボタン",
+          "amenity": "cafe",
+          "addr:full": "東京都練馬区北町2-39-2",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611011/",
+          "date": "2026-11-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202611011-02",
+      "name": "︎きりん珈琲",
+      "nameJa": "︎きりん珈琲",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-77539a125e",
+        "label": "せっかく喫茶店のモーニング"
+      },
+      "episode": {
+        "id": "202611011",
+        "date": "2026-11-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611011/"
+      },
+      "address": "東京都大田区大森西7-7-20 1階",
+      "featuredText": [
+        "厚焼たまごサンドセット 1100円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎きりん珈琲",
+          "amenity": "cafe",
+          "addr:full": "東京都大田区大森西7-7-20 1階",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611011/",
+          "date": "2026-11-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202610251-01",
+      "name": "︎中華 開拓",
+      "nameJa": "︎中華 開拓",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-bef50381c5",
+        "label": "せっかく少林少女グルメ"
+      },
+      "episode": {
+        "id": "202610251",
+        "date": "2026-10-25",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610251/"
+      },
+      "address": "神奈川県川崎市川崎区鋼管通1-18-7",
+      "featuredText": [
+        "「せっかく少林少女グルメ」",
+        "地元民の胃袋をつかむ味「中華 開拓」",
+        "肉ニラ炒め 850円（ごはん 300円）",
+        "味噌タンメン 800円",
+        "チャー麺 750円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎中華 開拓",
+          "amenity": "restaurant",
+          "addr:full": "神奈川県川崎市川崎区鋼管通1-18-7",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610251/",
+          "date": "2026-10-25"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202610251-02",
+      "name": "︎中華料理 一番",
+      "nameJa": "︎中華料理 一番",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-bef50381c5",
+        "label": "せっかく少林少女グルメ"
+      },
+      "episode": {
+        "id": "202610251",
+        "date": "2026-10-25",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610251/"
+      },
+      "address": "東京都杉並区阿佐谷北5-43-12",
+      "featuredText": [
+        "創業60年！店主1人で守り続ける味「中華料理 一番」",
+        "ラーメンチャーハンセット 1,100円",
+        "カレーライス 1,000円",
+        "レバニラ 1,100円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎中華料理 一番",
+          "amenity": "restaurant",
+          "addr:full": "東京都杉並区阿佐谷北5-43-12",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610251/",
+          "date": "2026-10-25"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202610181-01",
+      "name": "︎別亭 鳥茶屋",
+      "nameJa": "︎別亭 鳥茶屋",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-4133cae983",
+        "label": "せっかく通な路地裏グルメ"
+      },
+      "episode": {
+        "id": "202610181",
+        "date": "2026-10-18",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610181/"
+      },
+      "address": "東京都新宿区神楽坂3-6",
+      "featuredText": [
+        "『せっかく通な路地裏グルメ』",
+        "絶品鳥料理が人気の老舗『別亭 鳥茶屋』",
+        "鳥すき丼 1,640円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎別亭 鳥茶屋",
+          "amenity": "restaurant",
+          "addr:full": "東京都新宿区神楽坂3-6",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610181/",
+          "date": "2026-10-18"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202610181-02",
+      "name": "︎家めし殊衆 豊輝",
+      "nameJa": "︎家めし殊衆 豊輝",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-4133cae983",
+        "label": "せっかく通な路地裏グルメ"
+      },
+      "episode": {
+        "id": "202610181",
+        "date": "2026-10-18",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610181/"
+      },
+      "address": "東京都港区新橋3-2-10小野ビル2F",
+      "featuredText": [
+        "優しいおふくろの味『家めし殊衆 豊輝』",
+        "おばんざい定食 1,800円 ※1日3食限定"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎家めし殊衆 豊輝",
+          "addr:full": "東京都港区新橋3-2-10小野ビル2F",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610181/",
+          "date": "2026-10-18"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202610041-01",
+      "name": "︎Hotaru no Hikari",
+      "nameJa": "︎Hotaru no Hikari",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-0f372950d9",
+        "label": "せっかく設楽の充実グルメライフシミュレーション"
+      },
+      "episode": {
+        "id": "202610041",
+        "date": "2026-10-04",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/"
+      },
+      "address": "東京都港区虎ノ門2-5-5 ニュー虎ノ門ビル1階",
+      "featuredText": [
+        "おつまみ・珍味専門店「Hotaru no Hikari」",
+        "五分刈りの旦那 270円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎Hotaru no Hikari",
+          "addr:full": "東京都港区虎ノ門2-5-5 ニュー虎ノ門ビル1階",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/",
+          "date": "2026-10-04"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202610041-02",
+      "name": "︎松屋珈琲店",
+      "nameJa": "︎松屋珈琲店",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-0f372950d9",
+        "label": "せっかく設楽の充実グルメライフシミュレーション"
+      },
+      "episode": {
+        "id": "202610041",
+        "date": "2026-10-04",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/"
+      },
+      "address": "東京都港区虎ノ門3-8-16",
+      "featuredText": [
+        "創業108年！歴史ある自家焙煎「松屋珈琲店」",
+        "フジクリーミーのカフェオレ 450円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎松屋珈琲店",
+          "amenity": "cafe",
+          "addr:full": "東京都港区虎ノ門3-8-16",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/",
+          "date": "2026-10-04"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202610041-03",
+      "name": "︎光村",
+      "nameJa": "︎光村",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-0f372950d9",
+        "label": "せっかく設楽の充実グルメライフシミュレーション"
+      },
+      "episode": {
+        "id": "202610041",
+        "date": "2026-10-04",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/"
+      },
+      "address": "東京都港区西新橋2-33-3",
+      "featuredText": [
+        "創業95年！うなぎと天ぷらの老舗「光村」",
+        "活あなご重 2,200円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎光村",
+          "addr:full": "東京都港区西新橋2-33-3",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/",
+          "date": "2026-10-04"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202610041-04",
+      "name": "︎MAHIRO COFFEE ROASTERY",
+      "nameJa": "︎MAHIRO COFFEE ROASTERY",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-0f372950d9",
+        "label": "せっかく設楽の充実グルメライフシミュレーション"
+      },
+      "episode": {
+        "id": "202610041",
+        "date": "2026-10-04",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/"
+      },
+      "address": "東京都品川区大崎1-20-8 1F",
+      "featuredText": [
+        "バリエーション豊富！「MAHIRO COFFEE ROASTERY」",
+        "ネパールラム 800円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎MAHIRO COFFEE ROASTERY",
+          "amenity": "cafe",
+          "addr:full": "東京都品川区大崎1-20-8 1F",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/",
+          "date": "2026-10-04"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202610041-05",
+      "name": "︎魚玉",
+      "nameJa": "︎魚玉",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-0f372950d9",
+        "label": "せっかく設楽の充実グルメライフシミュレーション"
+      },
+      "episode": {
+        "id": "202610041",
+        "date": "2026-10-04",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/"
+      },
+      "address": "東京都品川区西品川3-5-2",
+      "featuredText": [
+        "創業60年！寿司職人の目利きが光る「魚玉」",
+        "スペシャル海鮮丼 1,500円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎魚玉",
+          "addr:full": "東京都品川区西品川3-5-2",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/",
+          "date": "2026-10-04"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202610041-06",
+      "name": "︎坂の上の駄菓子屋さん ひまわり",
+      "nameJa": "︎坂の上の駄菓子屋さん ひまわり",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-0f372950d9",
+        "label": "せっかく設楽の充実グルメライフシミュレーション"
+      },
+      "episode": {
+        "id": "202610041",
+        "date": "2026-10-04",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/"
+      },
+      "address": "東京都品川区西品川2-14-19",
+      "featuredText": [
+        "古民家の駄菓子屋さん「坂の上の駄菓子屋さん ひまわり」"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎坂の上の駄菓子屋さん ひまわり",
+          "addr:full": "東京都品川区西品川2-14-19",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/",
+          "date": "2026-10-04"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202609271-01",
+      "name": "︎みたけ食堂",
+      "nameJa": "︎みたけ食堂",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-e27ae6354e",
+        "label": "せっかくこんな朝ごはん食べられる人に私はなりたいグルメ"
+      },
+      "episode": {
+        "id": "202609271",
+        "date": "2026-09-27",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609271/"
+      },
+      "address": "東京都足立区谷在家2-5-2",
+      "featuredText": [
+        "創業59年！姉弟で守り続ける味『みたけ食堂』",
+        "サバみそ煮 350円",
+        "ライス（並） 300円",
+        "みそ汁 100円",
+        "おかず 70円～"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎みたけ食堂",
+          "amenity": "restaurant",
+          "addr:full": "東京都足立区谷在家2-5-2",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609271/",
+          "date": "2026-09-27"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202609271-02",
+      "name": "︎かつみの朝めし",
+      "nameJa": "︎かつみの朝めし",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-e27ae6354e",
+        "label": "せっかくこんな朝ごはん食べられる人に私はなりたいグルメ"
+      },
+      "episode": {
+        "id": "202609271",
+        "date": "2026-09-27",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609271/"
+      },
+      "address": "神奈川県茅ヶ崎市南湖4-23-33",
+      "featuredText": [
+        "アットホームな朝食専門店『かつみの朝めし』",
+        "雲仙ハムエッグ定食 1,400円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎かつみの朝めし",
+          "addr:full": "神奈川県茅ヶ崎市南湖4-23-33",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609271/",
+          "date": "2026-09-27"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202609201-01",
+      "name": "︎ブラウン喫茶デルコッファー",
+      "nameJa": "︎ブラウン喫茶デルコッファー",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-77539a125e",
+        "label": "せっかく喫茶店のモーニング"
+      },
+      "episode": {
+        "id": "202609201",
+        "date": "2026-09-20",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609201/"
+      },
+      "address": "東京都墨田区吾妻橋3-1-10 ローヤルジュン1F",
+      "featuredText": [
+        "『せっかく喫茶店のモーニング』",
+        "創業38年！憩いの空間「ブラウン喫茶デルコッファー」",
+        "チーズドッグ コーヒー630円＋チーズドッグ480円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎ブラウン喫茶デルコッファー",
+          "amenity": "cafe",
+          "addr:full": "東京都墨田区吾妻橋3-1-10 ローヤルジュン1F",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609201/",
+          "date": "2026-09-20"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202609201-02",
+      "name": "︎喫茶マカボイ",
+      "nameJa": "︎喫茶マカボイ",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-77539a125e",
+        "label": "せっかく喫茶店のモーニング"
+      },
+      "episode": {
+        "id": "202609201",
+        "date": "2026-09-20",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609201/"
+      },
+      "address": "東京都杉並区高井戸東2-26-7",
+      "featuredText": [
+        "癒やしのオシャレ空間「喫茶マカボイ」",
+        "スペシャルモーニングセット 750円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎喫茶マカボイ",
+          "amenity": "cafe",
+          "addr:full": "東京都杉並区高井戸東2-26-7",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609201/",
+          "date": "2026-09-20"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202609131-01",
+      "name": "︎喫茶 蔵",
+      "nameJa": "︎喫茶 蔵",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-4133cae983",
+        "label": "せっかく通な路地裏グルメ"
+      },
+      "episode": {
+        "id": "202609131",
+        "date": "2026-09-13",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609131/"
+      },
+      "address": "東京都足立区千住1-34-10",
+      "featuredText": [
+        "築100年の蔵をリノベーション『喫茶 蔵』",
+        "ホットサンド 1,000円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎喫茶 蔵",
+          "amenity": "cafe",
+          "addr:full": "東京都足立区千住1-34-10",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609131/",
+          "date": "2026-09-13"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202609131-02",
+      "name": "︎米久",
+      "nameJa": "︎米久",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-4133cae983",
+        "label": "せっかく通な路地裏グルメ"
+      },
+      "episode": {
+        "id": "202609131",
+        "date": "2026-09-13",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609131/"
+      },
+      "address": "東京都葛飾区新小岩1-50-6",
+      "featuredText": [
+        "近江牛を使用したすき焼き店『米久』",
+        "とりたま 1,500円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎米久",
+          "addr:full": "東京都葛飾区新小岩1-50-6",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609131/",
+          "date": "2026-09-13"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202608301-01",
+      "name": "︎麻布川越屋",
+      "nameJa": "︎麻布川越屋",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-bbb60f2179",
+        "label": "【せっかく設楽のグルメライフシミュレーション】"
+      },
+      "episode": {
+        "id": "202608301",
+        "date": "2026-08-30",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/"
+      },
+      "address": "東京都港区東新橋2-10-10",
+      "featuredText": [
+        "創業138年 豆菓子専門店「麻布川越屋」",
+        "落花糖 324円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎麻布川越屋",
+          "addr:full": "東京都港区東新橋2-10-10",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/",
+          "date": "2026-08-30"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202608301-02",
+      "name": "︎新橋 柴沼",
+      "nameJa": "︎新橋 柴沼",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-bbb60f2179",
+        "label": "【せっかく設楽のグルメライフシミュレーション】"
+      },
+      "episode": {
+        "id": "202608301",
+        "date": "2026-08-30",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/"
+      },
+      "address": "東京都港区新橋4-31-6 グランデ新橋ビル1F",
+      "featuredText": [
+        "創業338年の醤油蔵が直営「新橋 柴沼」",
+        "日替わり定食 唐揚げ 1,400円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎新橋 柴沼",
+          "addr:full": "東京都港区新橋4-31-6 グランデ新橋ビル1F",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/",
+          "date": "2026-08-30"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202608301-03",
+      "name": "︎珈琲大使館",
+      "nameJa": "︎珈琲大使館",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-bbb60f2179",
+        "label": "【せっかく設楽のグルメライフシミュレーション】"
+      },
+      "episode": {
+        "id": "202608301",
+        "date": "2026-08-30",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/"
+      },
+      "address": "東京都港区新橋4-30-4 藤代ビル",
+      "featuredText": [
+        "サラリーマン憩いの喫茶店「珈琲大使館」",
+        "ACCジュース 600円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎珈琲大使館",
+          "amenity": "cafe",
+          "addr:full": "東京都港区新橋4-30-4 藤代ビル",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/",
+          "date": "2026-08-30"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202608301-04",
+      "name": "︎La maison JOUVAUD",
+      "nameJa": "︎La maison JOUVAUD",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-bbb60f2179",
+        "label": "【せっかく設楽のグルメライフシミュレーション】"
+      },
+      "episode": {
+        "id": "202608301",
+        "date": "2026-08-30",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/"
+      },
+      "address": "東京都港区南麻布5-10-24",
+      "featuredText": [
+        "南フランスの老舗パティスリー「La maison JOUVAUD」",
+        "ジュレギフト 5個入り 2,268円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎La maison JOUVAUD",
+          "addr:full": "東京都港区南麻布5-10-24",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/",
+          "date": "2026-08-30"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202608301-05",
+      "name": "︎福田屋",
+      "nameJa": "︎福田屋",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-bbb60f2179",
+        "label": "【せっかく設楽のグルメライフシミュレーション】"
+      },
+      "episode": {
+        "id": "202608301",
+        "date": "2026-08-30",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/"
+      },
+      "address": "東京都渋谷区広尾5-3-14",
+      "featuredText": [
+        "鮮魚店の奥でいただく絶品定食「福田屋」",
+        "刺身盛り合せ定食 1,400円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎福田屋",
+          "addr:full": "東京都渋谷区広尾5-3-14",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/",
+          "date": "2026-08-30"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202608231-01",
+      "name": "湯河原温泉ふきや",
+      "nameJa": "湯河原温泉ふきや",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-07da4a4d9e",
+        "label": "せっかく宿の朝ごはん"
+      },
+      "episode": {
+        "id": "202608231",
+        "date": "2026-08-23",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608231/"
+      },
+      "address": "神奈川県足柄下郡湯河原町宮上398",
+      "featuredText": [
+        "創業90年！洗練された温泉宿「ふきや」",
+        "・アジの干物",
+        "・3品盛（イカの塩辛・明太子・めかぶ）",
+        "・出汁巻き玉子",
+        "・自家製豆腐",
+        "・お造り",
+        "・海苔"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "湯河原温泉ふきや",
+          "addr:full": "神奈川県足柄下郡湯河原町宮上398",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608231/",
+          "date": "2026-08-23"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202607191-01",
+      "name": "︎築地 漬け亭",
+      "nameJa": "︎築地 漬け亭",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-bbb60f2179",
+        "label": "【せっかく設楽のグルメライフシミュレーション】"
+      },
+      "episode": {
+        "id": "202607191",
+        "date": "2026-07-19",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/"
+      },
+      "address": "東京都中央区築地7-6-7 松田ビル 1F",
+      "featuredText": [
+        "漬け魚専門店「築地 漬け亭」",
+        "真あじ漬丼の具 600円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎築地 漬け亭",
+          "addr:full": "東京都中央区築地7-6-7 松田ビル 1F",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/",
+          "date": "2026-07-19"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202607191-02",
+      "name": "︎築地 江戸一",
+      "nameJa": "︎築地 江戸一",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-bbb60f2179",
+        "label": "【せっかく設楽のグルメライフシミュレーション】"
+      },
+      "episode": {
+        "id": "202607191",
+        "date": "2026-07-19",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/"
+      },
+      "address": "東京都中央区築地4-13-4",
+      "featuredText": [
+        "創業100年越え！築地で最古の佃煮専門店「築地 江戸一」",
+        "ゆず塩ほたて 600円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎築地 江戸一",
+          "addr:full": "東京都中央区築地4-13-4",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/",
+          "date": "2026-07-19"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202607191-03",
+      "name": "︎多け乃",
+      "nameJa": "︎多け乃",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-bbb60f2179",
+        "label": "【せっかく設楽のグルメライフシミュレーション】"
+      },
+      "episode": {
+        "id": "202607191",
+        "date": "2026-07-19",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/"
+      },
+      "address": "東京都中央区築地6-21-2",
+      "featuredText": [
+        "魚が自慢！地元民に愛される定食屋「多け乃」",
+        "てんぷら定食 1300円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎多け乃",
+          "addr:full": "東京都中央区築地6-21-2",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/",
+          "date": "2026-07-19"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202607191-04",
+      "name": "︎喫茶マコ",
+      "nameJa": "︎喫茶マコ",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-bbb60f2179",
+        "label": "【せっかく設楽のグルメライフシミュレーション】"
+      },
+      "episode": {
+        "id": "202607191",
+        "date": "2026-07-19",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/"
+      },
+      "address": "東京都中央区築地4-9-7 中富ビル203",
+      "featuredText": [
+        "築地で最も古い喫茶店「喫茶マコ」",
+        "ママの特製 秘伝スタミナジュース 700円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎喫茶マコ",
+          "amenity": "cafe",
+          "addr:full": "東京都中央区築地4-9-7 中富ビル203",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/",
+          "date": "2026-07-19"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202607191-05",
+      "name": "︎Artisan Lien",
+      "nameJa": "︎Artisan Lien",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-bbb60f2179",
+        "label": "【せっかく設楽のグルメライフシミュレーション】"
+      },
+      "episode": {
+        "id": "202607191",
+        "date": "2026-07-19",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/"
+      },
+      "address": "東京都港区白金1-14-3",
+      "featuredText": [
+        "新進気鋭のスイーツショップ「Artisan Lien」",
+        "ショコラテリーヌ 4,320円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎Artisan Lien",
+          "addr:full": "東京都港区白金1-14-3",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/",
+          "date": "2026-07-19"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202607191-06",
+      "name": "︎ゴリゴリバーガー",
+      "nameJa": "︎ゴリゴリバーガー",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-bbb60f2179",
+        "label": "【せっかく設楽のグルメライフシミュレーション】"
+      },
+      "episode": {
+        "id": "202607191",
+        "date": "2026-07-19",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/"
+      },
+      "address": "東京都港区西麻布1-2-3",
+      "featuredText": [
+        "アメリカンな雰囲気のバーガーショップ！「ゴリゴリバーガー」",
+        "チリビーンズバーガー 1,800円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎ゴリゴリバーガー",
+          "addr:full": "東京都港区西麻布1-2-3",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/",
+          "date": "2026-07-19"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202607121-01",
+      "name": "旅館たにがわ",
+      "nameJa": "旅館たにがわ",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-1cb4629dea",
+        "label": "全国の宿が設楽さんに朝ごはんをアピール！せっかく宿の朝ごはん"
+      },
+      "episode": {
+        "id": "202607121",
+        "date": "2026-07-12",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607121/"
+      },
+      "address": "群馬県利根郡みなかみ町谷川524-1",
+      "featuredText": [
+        "創業71年！趣深い、サービス豊富な温泉宿！「旅館たにがわ」",
+        "・鮎の一夜干し",
+        "・豚の角煮",
+        "・オクラとモロヘイヤのお浸し"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "旅館たにがわ",
+          "tourism": "hotel",
+          "addr:full": "群馬県利根郡みなかみ町谷川524-1",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607121/",
+          "date": "2026-07-12"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202607051-01",
+      "name": "︎蘭蝶",
+      "nameJa": "︎蘭蝶",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-77539a125e",
+        "label": "せっかく喫茶店のモーニング"
+      },
+      "episode": {
+        "id": "202607051",
+        "date": "2026-07-05",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607051/"
+      },
+      "address": "東京都足立区綾瀬2-29-1 オーキッドガーデン",
+      "featuredText": [
+        "『せっかく喫茶店のモーニング』",
+        "創業57年のレトロ喫茶「蘭蝶」",
+        "焼き魚定食 950円 ※7月中に値段変更予定"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎蘭蝶",
+          "addr:full": "東京都足立区綾瀬2-29-1 オーキッドガーデン",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607051/",
+          "date": "2026-07-05"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202607051-02",
+      "name": "︎茶房 武蔵野文庫",
+      "nameJa": "︎茶房 武蔵野文庫",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-77539a125e",
+        "label": "せっかく喫茶店のモーニング"
+      },
+      "episode": {
+        "id": "202607051",
+        "date": "2026-07-05",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607051/"
+      },
+      "address": "東京都武蔵野市吉祥寺2-13-4 井野ビル",
+      "featuredText": [
+        "著名人が通った「茶房 武蔵野文庫」",
+        "ホットサンド 350円 ※1日10食限定"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎茶房 武蔵野文庫",
+          "addr:full": "東京都武蔵野市吉祥寺2-13-4 井野ビル",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607051/",
+          "date": "2026-07-05"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202605101-01",
+      "name": "︎カネダイ大野商店",
+      "nameJa": "︎カネダイ大野商店",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-a822c82fe7",
+        "label": "【せっかく干物グルメ】生干しししゃも"
+      },
+      "episode": {
+        "id": "202605101",
+        "date": "2026-05-10",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202605101/"
+      },
+      "address": "北海道勇払郡むかわ町美幸2丁目42",
+      "featuredText": [
+        "生干しししゃも 大オス10尾 2,000円",
+        "5Lメス10尾 2,300円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎カネダイ大野商店",
+          "addr:full": "北海道勇払郡むかわ町美幸2丁目42",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202605101/",
+          "date": "2026-05-10"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202605101-02",
+      "name": "︎食肉石本商店",
+      "nameJa": "︎食肉石本商店",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-a822c82fe7",
+        "label": "【せっかく干物グルメ】生干しししゃも"
+      },
+      "episode": {
+        "id": "202605101",
+        "date": "2026-05-10",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202605101/"
+      },
+      "address": "岡山県津山市横山579",
+      "featuredText": [
+        "干し肉 200g 1,500円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎食肉石本商店",
+          "addr:full": "岡山県津山市横山579",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202605101/",
+          "date": "2026-05-10"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202604261-01",
+      "name": "︎maison cœlacanthe（メゾン シーラカンス）",
+      "nameJa": "︎maison cœlacanthe（メゾン シーラカンス）",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-c905cc6f5d",
+        "label": "せっかく甘＆塩っぱグルメ"
+      },
+      "episode": {
+        "id": "202604261",
+        "date": "2026-04-26",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202604261/"
+      },
+      "address": "宮城県仙台市青葉区一番町2-2-3",
+      "featuredText": [
+        "『せっかく甘＆塩っぱグルメ』",
+        "シーラカンス モナカ／6個入（簡易箱入）袋付 2,350円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎maison cœlacanthe（メゾン シーラカンス）",
+          "addr:full": "宮城県仙台市青葉区一番町2-2-3",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202604261/",
+          "date": "2026-04-26"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202604261-02",
+      "name": "TON-MESHI（トンメシ）",
+      "nameJa": "TON-MESHI（トンメシ）",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-c905cc6f5d",
+        "label": "せっかく甘＆塩っぱグルメ"
+      },
+      "episode": {
+        "id": "202604261",
+        "date": "2026-04-26",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202604261/"
+      },
+      "address": "静岡県沼津市高島本町3-20",
+      "featuredText": [
+        "ピーナッツチーズサンド 1,300円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "TON-MESHI（トンメシ）",
+          "addr:full": "静岡県沼津市高島本町3-20",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202604261/",
+          "date": "2026-04-26"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202603291-01",
+      "name": "︎新選堂",
+      "nameJa": "︎新選堂",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-a96e876543",
+        "label": "【せっかく花見のワンハンドグルメ】焼竹の子"
+      },
+      "episode": {
+        "id": "202603291",
+        "date": "2026-03-29",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603291/"
+      },
+      "address": "京都府京都市東山区八坂神社参道",
+      "featuredText": [
+        "焼竹の子 500円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎新選堂",
+          "addr:full": "京都府京都市東山区八坂神社参道",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603291/",
+          "date": "2026-03-29"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202603291-02",
+      "name": "くどう勝商店",
+      "nameJa": "くどう勝商店",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-a96e876543",
+        "label": "【せっかく花見のワンハンドグルメ】焼竹の子"
+      },
+      "episode": {
+        "id": "202603291",
+        "date": "2026-03-29",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603291/"
+      },
+      "address": "青森県弘前市城東5-20-1",
+      "featuredText": [
+        "ジャンボおでん 200円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "くどう勝商店",
+          "addr:full": "青森県弘前市城東5-20-1",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603291/",
+          "date": "2026-03-29"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202603291-03",
+      "name": "千本桜茶屋",
+      "nameJa": "千本桜茶屋",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-a96e876543",
+        "label": "【せっかく花見のワンハンドグルメ】焼竹の子"
+      },
+      "episode": {
+        "id": "202603291",
+        "date": "2026-03-29",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603291/"
+      },
+      "address": "岐阜県関市武芸川町谷口（奥長良川県立自然公園内）",
+      "featuredText": [
+        "とり餅コッコちゃん 500円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "千本桜茶屋",
+          "amenity": "restaurant",
+          "addr:full": "岐阜県関市武芸川町谷口（奥長良川県立自然公園内）",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603291/",
+          "date": "2026-03-29"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202603151-01",
+      "name": "︎佐井村漁業協同組合",
+      "nameJa": "︎佐井村漁業協同組合",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-52159f50a4",
+        "label": "【せっかく粕漬けグルメ】ヒラメ豊盃粕漬け"
+      },
+      "episode": {
+        "id": "202603151",
+        "date": "2026-03-15",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603151/"
+      },
+      "address": "青森県下北郡佐井村佐井糠森144-1",
+      "featuredText": [
+        "ヒラメ豊盃粕漬け 960円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎佐井村漁業協同組合",
+          "addr:full": "青森県下北郡佐井村佐井糠森144-1",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603151/",
+          "date": "2026-03-15"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202603151-02",
+      "name": "魚久",
+      "nameJa": "魚久",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-52159f50a4",
+        "label": "【せっかく粕漬けグルメ】ヒラメ豊盃粕漬け"
+      },
+      "episode": {
+        "id": "202603151",
+        "date": "2026-03-15",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603151/"
+      },
+      "address": "東京都日本橋人形町1-1-20",
+      "featuredText": [
+        "いいだこ京粕漬 648円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "魚久",
+          "addr:full": "東京都日本橋人形町1-1-20",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603151/",
+          "date": "2026-03-15"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202603081-01",
+      "name": "︎肉の上髙原",
+      "nameJa": "︎肉の上髙原",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-d3331c1191",
+        "label": "【せっかく焼肉のタレ】"
+      },
+      "episode": {
+        "id": "202603081",
+        "date": "2026-03-08",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603081/"
+      },
+      "address": "鹿児島県指宿市大牟礼4-1-4",
+      "featuredText": [
+        "【鹿児島県民専用やきにくのたれ】680円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎肉の上髙原",
+          "addr:full": "鹿児島県指宿市大牟礼4-1-4",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603081/",
+          "date": "2026-03-08"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202603081-02",
+      "name": "井上醤油店",
+      "nameJa": "井上醤油店",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-d3331c1191",
+        "label": "【せっかく焼肉のタレ】"
+      },
+      "episode": {
+        "id": "202603081",
+        "date": "2026-03-08",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603081/"
+      },
+      "address": "島根県仁多郡奥出雲町下阿井1430-2",
+      "featuredText": [
+        "【よろず赤みそだれ】518円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "井上醤油店",
+          "addr:full": "島根県仁多郡奥出雲町下阿井1430-2",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603081/",
+          "date": "2026-03-08"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202602221-01",
+      "name": "︎かとりや",
+      "nameJa": "︎かとりや",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-23539d357a",
+        "label": "せっかく染みてるグルメ"
+      },
+      "episode": {
+        "id": "202602221",
+        "date": "2026-02-22",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202602221/"
+      },
+      "address": "神奈川県川崎市高津区溝口2-7-13",
+      "featuredText": [
+        "「せっかく染みてるグルメ」",
+        "【地元で63年愛され続ける「かとりや」】",
+        "煮込み 570円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎かとりや",
+          "addr:full": "神奈川県川崎市高津区溝口2-7-13",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202602221/",
+          "date": "2026-02-22"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202602221-02",
+      "name": "︎車屋",
+      "nameJa": "︎車屋",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-23539d357a",
+        "label": "せっかく染みてるグルメ"
+      },
+      "episode": {
+        "id": "202602221",
+        "date": "2026-02-22",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202602221/"
+      },
+      "address": "東京都文京区根津2-18-2",
+      "featuredText": [
+        "【料理の鉄人の右腕が営む人気大衆割烹「車屋」】",
+        "ぶり大根 1045円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎車屋",
+          "addr:full": "東京都文京区根津2-18-2",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202602221/",
+          "date": "2026-02-22"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601251-01",
+      "name": "︎博多料亭 稚加榮",
+      "nameJa": "︎博多料亭 稚加榮",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-ee209d173f",
+        "label": "せっかくまん"
+      },
+      "episode": {
+        "id": "202601251",
+        "date": "2026-01-25",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601251/"
+      },
+      "address": "福岡県福岡市中央区大名2丁目2-17",
+      "featuredText": [
+        "『せっかくまん』",
+        "和牛肉まん 388円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎博多料亭 稚加榮",
+          "addr:full": "福岡県福岡市中央区大名2丁目2-17",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601251/",
+          "date": "2026-01-25"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601251-02",
+      "name": "手作り台湾肉包 鹿港",
+      "nameJa": "手作り台湾肉包 鹿港",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-ee209d173f",
+        "label": "せっかくまん"
+      },
+      "episode": {
+        "id": "202601251",
+        "date": "2026-01-25",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601251/"
+      },
+      "address": "東京都世田谷区世田谷3丁目1-12",
+      "featuredText": [
+        "カレー肉まん 300円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "手作り台湾肉包 鹿港",
+          "addr:full": "東京都世田谷区世田谷3丁目1-12",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601251/",
+          "date": "2026-01-25"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601181-01",
+      "name": "︎山形鶴岡市",
+      "nameJa": "︎山形鶴岡市",
+      "recordType": "mentioned_place",
+      "programProject": {
+        "id": "project-e796570b5f",
+        "label": "【せっかくみんなで囲む汁】どんがら汁"
+      },
+      "episode": {
+        "id": "202601181",
+        "date": "2026-01-18",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601181/"
+      },
+      "address": null,
+      "featuredText": [],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎山形鶴岡市"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601181/",
+          "date": "2026-01-18"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "address_missing"
+        }
+      }
+    },
+    {
+      "id": "202601181-02",
+      "name": "山梨県富士川町",
+      "nameJa": "山梨県富士川町",
+      "recordType": "mentioned_place",
+      "programProject": {
+        "id": "project-e796570b5f",
+        "label": "【せっかくみんなで囲む汁】どんがら汁"
+      },
+      "episode": {
+        "id": "202601181",
+        "date": "2026-01-18",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601181/"
+      },
+      "address": null,
+      "featuredText": [],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "山梨県富士川町"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601181/",
+          "date": "2026-01-18"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "address_missing"
+        }
+      }
+    },
+    {
+      "id": "202601181-03",
+      "name": "北海道函館市",
+      "nameJa": "北海道函館市",
+      "recordType": "mentioned_place",
+      "programProject": {
+        "id": "project-e796570b5f",
+        "label": "【せっかくみんなで囲む汁】どんがら汁"
+      },
+      "episode": {
+        "id": "202601181",
+        "date": "2026-01-18",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601181/"
+      },
+      "address": null,
+      "featuredText": [],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "北海道函館市"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601181/",
+          "date": "2026-01-18"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "address_missing"
+        }
+      }
+    },
+    {
+      "id": "202601111-01",
+      "name": "︎GUILTY’S（ギルティーズ）",
+      "nameJa": "︎GUILTY’S（ギルティーズ）",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-c905cc6f5d",
+        "label": "せっかく甘＆塩っぱグルメ"
+      },
+      "episode": {
+        "id": "202601111",
+        "date": "2026-01-11",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601111/"
+      },
+      "address": "東京都江東区北砂2丁目17-1（アリオ北砂店）",
+      "featuredText": [
+        "『せっかく甘＆塩っぱグルメ』",
+        "厚切りベーコン＆じゅわっとメイプル 590円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎GUILTY’S（ギルティーズ）",
+          "addr:full": "東京都江東区北砂2丁目17-1（アリオ北砂店）",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601111/",
+          "date": "2026-01-11"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601111-02",
+      "name": "Ya Kun Kaya Toast国際フォーラム店（ヤクン カヤ トースト）",
+      "nameJa": "Ya Kun Kaya Toast国際フォーラム店（ヤクン カヤ トースト）",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-c905cc6f5d",
+        "label": "せっかく甘＆塩っぱグルメ"
+      },
+      "episode": {
+        "id": "202601111",
+        "date": "2026-01-11",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601111/"
+      },
+      "address": "東京都千代田区丸の内3丁目5-1 東京国際フォーラム1階",
+      "featuredText": [
+        "カヤトーストセット 950円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "Ya Kun Kaya Toast国際フォーラム店（ヤクン カヤ トースト）",
+          "addr:full": "東京都千代田区丸の内3丁目5-1 東京国際フォーラム1階",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601111/",
+          "date": "2026-01-11"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-01",
+      "name": "︎駿河屋",
+      "nameJa": "︎駿河屋",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "千葉県成田市仲町359",
+      "featuredText": [
+        "①成田山新勝寺の初詣で是非とも味わいたい「駿河屋」",
+        "【うな重】6,600円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎駿河屋",
+          "addr:full": "千葉県成田市仲町359",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-02",
+      "name": "︎甘味処三芳家",
+      "nameJa": "︎甘味処三芳家",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "千葉県成田市仲町386-2",
+      "featuredText": [
+        "②成田山新勝寺の初詣で是非とも味わいたい「甘味処三芳家」",
+        "【ピーナッツあべかわもち】1,200円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎甘味処三芳家",
+          "addr:full": "千葉県成田市仲町386-2",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-03",
+      "name": "︎手打ちそば大黒屋",
+      "nameJa": "︎手打ちそば大黒屋",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "千葉県成田市仲町376",
+      "featuredText": [
+        "③成田山新勝寺の初詣で是非とも味わいたい「手打ちそば大黒屋」",
+        "【蕎麦屋が作る渾身のカレーパン】300円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎手打ちそば大黒屋",
+          "amenity": "restaurant",
+          "addr:full": "千葉県成田市仲町376",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-04",
+      "name": "︎鍋屋源五右衛門",
+      "nameJa": "︎鍋屋源五右衛門",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "千葉県成田市本町338",
+      "featuredText": [
+        "④成田山新勝寺の初詣で是非とも味わいたい「鍋屋源五右衛門」",
+        "【豚ロースの酒粕漬け】1,140円 ※1パック2枚入り"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎鍋屋源五右衛門",
+          "addr:full": "千葉県成田市本町338",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-05",
+      "name": "︎川村佐平治商店",
+      "nameJa": "︎川村佐平治商店",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "千葉県成田市仲町381",
+      "featuredText": [
+        "⑤成田山新勝寺の初詣で是非とも味わいたい「川村佐平治商店」",
+        "【鉄砲不動漬け】750円 ※中辛1本入り"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎川村佐平治商店",
+          "addr:full": "千葉県成田市仲町381",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-06",
+      "name": "︎本家やまびこ",
+      "nameJa": "︎本家やまびこ",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "栃木県日光市安川町10-8",
+      "featuredText": [
+        "①日光東照宮の初詣で是非とも味わいたい「本家やまびこ」",
+        "【ゆばそば】1,100円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎本家やまびこ",
+          "addr:full": "栃木県日光市安川町10-8",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-07",
+      "name": "︎山内茶寮 大光坊",
+      "nameJa": "︎山内茶寮 大光坊",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "栃木県日光市山内2366",
+      "featuredText": [
+        "②日光東照宮の初詣で是非とも味わいたい「山内茶寮 大光坊」",
+        "【饅頭ぜんざい】1,320円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎山内茶寮 大光坊",
+          "addr:full": "栃木県日光市山内2366",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-08",
+      "name": "︎日光宮前だんご",
+      "nameJa": "︎日光宮前だんご",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "栃木県日光市中鉢石町934-1",
+      "featuredText": [
+        "③日光東照宮の初詣で是非とも味わいたい「日光宮前だんご」",
+        "【宮前だんご】500円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎日光宮前だんご",
+          "addr:full": "栃木県日光市中鉢石町934-1",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-09",
+      "name": "︎西洋料理 明治の館",
+      "nameJa": "︎西洋料理 明治の館",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "栃木県日光市山内2339-1",
+      "featuredText": [
+        "④日光東照宮の初詣で是非とも味わいたい「西洋料理 明治の館」",
+        "【ビーフシチュー】2,700円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎西洋料理 明治の館",
+          "amenity": "restaurant",
+          "addr:full": "栃木県日光市山内2339-1",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-10",
+      "name": "︎綿半 大通り店",
+      "nameJa": "︎綿半 大通り店",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "栃木県日光市下鉢石町799",
+      "featuredText": [
+        "⑤日光東照宮の初詣で是非とも味わいたい「綿半 大通り店」",
+        "【竹川包煉羊羹】2,700円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎綿半 大通り店",
+          "addr:full": "栃木県日光市下鉢石町799",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-11",
+      "name": "︎三河屋",
+      "nameJa": "︎三河屋",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "東京都葛飾区柴又4-8-16",
+      "featuredText": [
+        "①柴又帝釈天の初詣で是非とも味わいたい「三河屋」",
+        "【肉入り焼きそば】500円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎三河屋",
+          "addr:full": "東京都葛飾区柴又4-8-16",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-12",
+      "name": "︎川千家",
+      "nameJa": "︎川千家",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "東京都葛飾区柴又7-6-16",
+      "featuredText": [
+        "②柴又帝釈天の初詣で是非とも味わいたい「川千家」",
+        "【えび天重】2,800円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎川千家",
+          "addr:full": "東京都葛飾区柴又7-6-16",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-13",
+      "name": "︎門前とらや",
+      "nameJa": "︎門前とらや",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "東京都葛飾区柴又7-7-5",
+      "featuredText": [
+        "③柴又帝釈天の初詣で是非とも味わいたい「門前とらや」",
+        "【ラーメン】800円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎門前とらや",
+          "addr:full": "東京都葛飾区柴又7-7-5",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-14",
+      "name": "︎亀家本舗",
+      "nameJa": "︎亀家本舗",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "東京都葛飾区柴又7-7-9",
+      "featuredText": [
+        "④柴又帝釈天の初詣で是非とも味わいたい「亀家本舗」",
+        "【草団子12粒】650円 ※冷凍"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎亀家本舗",
+          "addr:full": "東京都葛飾区柴又7-7-9",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "id": "202601011-15",
+      "name": "︎柴又丸仁",
+      "nameJa": "︎柴又丸仁",
+      "recordType": "venue",
+      "programProject": {
+        "id": "project-04d22a3eb5",
+        "label": "人気初詣スポットの3か所の絶品グルメをお届け"
+      },
+      "episode": {
+        "id": "202601011",
+        "date": "2026-01-01",
+        "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/"
+      },
+      "address": "東京都葛飾区柴又7-6-18",
+      "featuredText": [
+        "⑤柴又帝釈天の初詣で是非とも味わいたい「柴又丸仁」",
+        "【瑞松50】5,400円"
+      ],
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "accuracyMeters": null
+      },
+      "osm": {
+        "elementType": null,
+        "elementId": null,
+        "matchStatus": "unmatched",
+        "candidateTags": {
+          "name": "︎柴又丸仁",
+          "addr:full": "東京都葛飾区柴又7-6-18",
+          "addr:country": "JP"
+        },
+        "source": {
+          "publisher": "TBS Television",
+          "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
+          "date": "2026-01-01"
+        },
+        "addressVerification": "published_by_tbs_unverified",
+        "geocoding": {
+          "provider": "Nominatim",
+          "status": "pending"
+        }
+      }
+    }
+  ]
+}

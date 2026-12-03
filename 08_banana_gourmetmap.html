@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="バナナマンの早起きせっかくグルメ！！ 2026年の放送で紹介されたお店・グルメを企画別に探すローカルカタログと地図。">
+  <title>バナナせっかくグルメマップ 2026</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <style>
+    :root{color-scheme:dark;--bg:#0b1220;--panel:#111c2e;--line:#26364e;--muted:#9aabc2;--text:#eef4ff;--gold:#f6c453;--blue:#60a5fa}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans JP",sans-serif}
+    header{height:64px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 22px;background:#0d1728}
+    header a{color:#c7d5eb;text-decoration:none;font-size:14px}header a:hover{color:white}.brand{font-weight:750;font-size:17px;letter-spacing:.02em}
+    .intro{padding:20px 22px 14px;max-width:1500px;margin:auto}.intro h1{font-size:clamp(21px,3vw,30px);margin:0 0 6px}.intro p{margin:0;color:var(--muted);font-size:13px;line-height:1.7}
+    .layout{height:calc(100vh - 157px);min-height:540px;display:grid;grid-template-columns:minmax(330px,390px) 1fr;border-top:1px solid var(--line)}
+    aside{background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
+    .controls{padding:14px;border-bottom:1px solid var(--line);display:grid;gap:9px}.control-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    input,select{width:100%;background:#0b1423;color:var(--text);border:1px solid #354761;border-radius:8px;padding:10px 11px;font:inherit;font-size:13px;min-width:0}input::placeholder{color:#8192a9}
+    .stats{display:flex;gap:7px;flex-wrap:wrap;color:var(--muted);font-size:11px}.pill{border:1px solid #34445d;padding:4px 7px;border-radius:99px}
+    #results{overflow:auto;padding:8px;flex:1}.card{padding:12px;margin:6px 0;background:#142238;border:1px solid #273b57;border-radius:10px;cursor:pointer}.card:hover,.card.active{border-color:var(--gold);background:#1a2a42}
+    .card h2{font-size:15px;margin:0 0 4px}.sub{font-size:11px;color:var(--gold);margin-bottom:6px}.card p{font-size:12px;line-height:1.6;color:#c4d0e1;margin:4px 0}.address{color:#9eafc6!important}.card a{font-size:12px;color:#87c5ff;text-decoration:none}.card a:hover{text-decoration:underline}
+    .map-wrap{position:relative;min-width:0}#map{height:100%;background:#182435}.map-note{position:absolute;z-index:500;top:12px;left:62px;max-width:min(500px,calc(100% - 78px));padding:8px 11px;background:#0b1423eF;border:1px solid #52627a;border-radius:8px;font-size:11px;color:#dbe5f1;line-height:1.5}
+    .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#101c2d;color:#edf3fd}.leaflet-popup-content{line-height:1.6}.leaflet-popup-content a{color:#79bcff}
+    footer{padding:12px 20px;color:var(--muted);font-size:11px;border-top:1px solid var(--line);line-height:1.7}footer a{color:#9dccff}
+    .empty{padding:20px;color:var(--muted);font-size:13px;line-height:1.7}.status{color:#f2d287}
+    @media(max-width:760px){header{height:56px;padding:0 14px}.brand{font-size:15px}.intro{padding:14px}.layout{height:auto;min-height:0;display:flex;flex-direction:column}.map-wrap{height:43vh;min-height:300px;order:0}aside{height:52vh;min-height:350px;border-right:0;order:1}footer{font-size:10px}}
+  </style>
+</head>
+<body>
+  <header><a href="index.html">← ダッシュボード</a><span class="brand">MODULE #08</span></header>
+  <section class="intro">
+    <h1>バナナせっかくグルメマップ 2026</h1>
+    <p>「バナナマンの早起きせっかくグルメ！！」2026年の放送アーカイブを企画別に整理。番組で紹介されたお店や食材を検索できます。</p>
+  </section>
+  <main class="layout">
+    <aside>
+      <div class="controls">
+        <input id="search" type="search" placeholder="店名・住所・料理を検索" aria-label="店名、住所、料理を検索">
+        <div class="control-row"><select id="project"><option value="">すべての企画</option></select><select id="month"><option value="">すべての月</option></select></div>
+        <div class="stats"><span class="pill" id="episode-count">放送 0 回</span><span class="pill" id="record-count">紹介 0 件</span><span class="pill" id="mapped-count">地図候補 0 件</span></div>
+      </div>
+      <div id="results" aria-live="polite"><div class="empty">カタログを読み込んでいます…</div></div>
+    </aside>
+    <section class="map-wrap" aria-label="OpenStreetMap地図">
+      <div id="map"></div>
+      <div class="map-note">公開住所からOSM座標を確認できた記録のみピンを表示します。未解決の住所は各記録の「OpenStreetMapで検索」から確認できます。</div>
+    </section>
+  </main>
+  <footer>
+    データ出典：<a href="https://www.tbs.co.jp/sekkaku-h/archive/2026.html" target="_blank" rel="noopener">TBSテレビ 2026年これまでの放送</a>。住所・料理・価格は放送時点の掲載情報です。<br>
+    地図 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>。地図候補の座標はNominatim検索結果で、店舗の正確な位置やOSMへの登録を示すものではありません。
+  </footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script>
+    const DATA_URL = './dB/banana_gourmet_2026.json';
+    const map = L.map('map', { scrollWheelZoom: true }).setView([36.1, 138.2], 5);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
+    }).addTo(map);
+    const markers = L.featureGroup().addTo(map);
+    let catalog;
+    let activeId = null;
+    const $ = (id) => document.getElementById(id);
+    const safe = (value) => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+    const osmSearch = (record) => 'https://www.openstreetmap.org/search?query=' + encodeURIComponent([record.name, record.address].filter(Boolean).join(' '));
+    const visibleRecords = () => {
+      const q = $('search').value.trim().toLocaleLowerCase();
+      const project = $('project').value;
+      const month = $('month').value;
+      return catalog.records.filter(record => {
+        const text = [record.name, record.address, ...(record.featuredText || []), record.programProject?.label, record.episode?.date].join(' ').toLocaleLowerCase();
+        return (!q || text.includes(q)) && (!project || record.programProject?.id === project) && (!month || record.episode?.date?.slice(5,7) === month);
+      });
+    };
+    const visibleEpisodes = () => {
+      const q = $('search').value.trim().toLocaleLowerCase();
+      const project = $('project').value;
+      const month = $('month').value;
+      return catalog.episodes.filter(ep => {
+        const text = [ep.title, ep.projectLabel, ...(ep.featuredItems || [])].join(' ').toLocaleLowerCase();
+        return (!q || text.includes(q)) && (!project || ep.projectId === project) && (!month || ep.date.slice(5,7) === month);
+      });
+    };
+    function popupHtml(record) {
+      const dishes = (record.featuredText || []).filter(Boolean).slice(-5).map(safe).join('<br>');
+      return `<strong>${safe(record.name)}</strong><br>${safe(record.episode.date)} · ${safe(record.programProject.label)}${dishes ? '<br>' + dishes : ''}${record.address ? '<br>' + safe(record.address) : ''}<br><a href="${osmSearch(record)}" target="_blank" rel="noopener">OSMで場所を確認</a> · <a href="${safe(record.episode.url)}" target="_blank" rel="noopener">TBS放送ページ</a>`;
+    }
+    function drawMarkers(records) {
+      markers.clearLayers();
+      records.filter(r => Number.isFinite(r.location?.latitude) && Number.isFinite(r.location?.longitude)).forEach(record => {
+        L.marker([record.location.latitude, record.location.longitude]).bindPopup(popupHtml(record)).addTo(markers);
+      });
+      const points = markers.getLayers();
+      if (points.length) map.fitBounds(markers.getBounds().pad(0.12), { maxZoom: 13 });
+    }
+    function render() {
+      const records = visibleRecords();
+      const episodes = visibleEpisodes();
+      const mapped = records.filter(r => Number.isFinite(r.location?.latitude) && Number.isFinite(r.location?.longitude)).length;
+      $('episode-count').textContent = `放送 ${episodes.length} 回`;
+      $('record-count').textContent = `紹介 ${records.length} 件`;
+      $('mapped-count').textContent = `地図候補 ${mapped} 件`;
+      const recordCards = records.length ? records.map(record => {
+        const details = (record.featuredText || []).filter(line => line && !line.startsWith('住所')).slice(-4);
+        return `<article class="card ${record.id === activeId ? 'active' : ''}" data-id="${safe(record.id)}">
+          <div class="sub">${safe(record.episode.date)} · ${safe(record.programProject.label)}</div><h2>${safe(record.name)}</h2>
+          ${details.map(line => `<p>${safe(line)}</p>`).join('')}
+          ${record.address ? `<p class="address">${safe(record.address)}</p>` : '<p class="status">住所は放送ページに掲載されていません</p>'}
+          <details><summary>放送で紹介された料理・商品</summary><p>${(catalog.episodes.find(ep => ep.id === record.episode.id)?.featuredItems || []).map(safe).join('<br>')}</p><a href="${safe(record.episode.url)}" target="_blank" rel="noopener">TBSの放送ページ ↗</a></details>
+          <a href="${osmSearch(record)}" target="_blank" rel="noopener">OpenStreetMapで検索 ↗</a>
+        </article>`;
+      }).join('') : '<div class="empty">条件に一致する場所の記録はありません。</div>';
+      const archiveIndex = `<details class="card"><summary>放送アーカイブ一覧（${episodes.length}回）</summary>${episodes.map(ep => `<div class="card"><div class="sub">${safe(ep.date)} · ${safe(ep.projectLabel)}</div><h2>${safe(ep.title)}</h2><p>${(ep.featuredItems || []).map(safe).join('<br>')}</p><a href="${safe(ep.url)}" target="_blank" rel="noopener">TBSの放送ページ ↗</a></div>`).join('')}</details>`;
+      $('results').innerHTML = recordCards + archiveIndex;
+      drawMarkers(records);
+      document.querySelectorAll('.card').forEach(card => card.addEventListener('click', event => {
+        if (event.target.closest('a')) return;
+        activeId = card.dataset.id;
+        const record = catalog.records.find(r => r.id === activeId);
+        if (Number.isFinite(record.location?.latitude) && Number.isFinite(record.location?.longitude)) {
+          map.setView([record.location.latitude, record.location.longitude], 15);
+          markers.eachLayer(marker => { if (marker.getLatLng().lat === record.location.latitude && marker.getLatLng().lng === record.location.longitude) marker.openPopup(); });
+        } else {
+          document.querySelector('.map-note').textContent = `${record.name}: 地図座標候補はありません。住所リンクからOpenStreetMapで検索してください。`;
+        }
+        render();
+      }));
+    }
+    async function init() {
+      try {
+        const response = await fetch(DATA_URL);
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        catalog = await response.json();
+        const projects = new Map();
+        catalog.episodes.forEach(ep => projects.set(ep.projectId, ep.projectLabel));
+        [...projects].sort((a,b) => a[1].localeCompare(b[1], 'ja')).forEach(([id,label]) => $('project').add(new Option(label, id)));
+        for (let month = 1; month <= 12; month++) $('month').add(new Option(`${month}月`, String(month).padStart(2,'0')));
+        $('search').addEventListener('input', render);
+        $('project').addEventListener('change', render);
+        $('month').addEventListener('change', render);
+        render();
+      } catch (error) {
+        $('results').innerHTML = `<div class="empty">カタログを読み込めませんでした。ページをHTTPS経由で開き、${safe(DATA_URL)} が配置されていることを確認してください。<br>${safe(error.message)}</div>`;
+      }
+    }
+    init();
+  </script>
+</body>
+</html>
