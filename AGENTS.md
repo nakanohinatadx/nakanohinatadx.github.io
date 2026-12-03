@@ -89,7 +89,7 @@ The 2026 Banana Gourmet catalog is:
 dB/banana_gourmet_2026.json
 ```
 
-It contains the published 2026 episode index and detail text, project/theme labels, featured place references, TBS source URLs, published addresses, candidate OSM tags, and optional Nominatim coordinate candidates. Keep source and coordinate attribution with the data. A coordinate candidate is not a confirmed shop match; never treat the candidate OSM element ID as the shop's OSM ID without manual verification.
+It contains the published 2026 episode index, concise featured food facts, project/theme labels, place references, TBS source URLs, published addresses, candidate OSM tags, and optional GSI address-search coordinate candidates. Keep source and coordinate attribution with the data. A coordinate candidate is not a confirmed shop match; never treat a geocoder's result as the shop's OSM ID without manual verification.
 
 It uses schema version 1 with a `records` array. Each record has an `id`, `recordedAt`, a `location` object (`latitude`, `longitude`, `accuracyMeters`, `positionAdjusted`), and a `category` object (`level1Id`, `level1Label`, `level2Id`, `level2Label`). Optional `isSample: true` marks synthetic demo rows; keep those visibly identified and do not present them as real observations. The EmailJS value row order is `id`, `recordedAt`, `latitude`, `longitude`, `accuracyMeters`, `positionAdjusted`, `level1Id`, `level1Label`, `level2Id`, `level2Label`. Preserve this order when handling returned rows. Category IDs A-H and A.1-H.3 are stable; labels must agree with the selected IDs.
 

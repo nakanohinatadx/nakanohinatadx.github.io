@@ -6,9 +6,9 @@
   "source": {
     "archiveUrl": "https://www.tbs.co.jp/sekkaku-h/archive/2026.html",
     "publisher": "TBS Television",
-    "retrievedAt": "2026-12-03T12:20:17Z"
+    "retrievedAt": "2026-12-03T12:46:33Z"
   },
-  "osmUsage": "OSM candidate tags and Nominatim coordinates are research metadata only. Verify each place and follow OpenStreetMap attribution and licensing before reuse; this catalog does not edit OSM.",
+  "osmUsage": "Suggested OSM tags and GSI address-search coordinates are research metadata only. Verify each place and follow OpenStreetMap and GSI attribution/usage terms before reuse; this catalog does not edit OSM.",
   "episodes": [
     {
       "id": "202611291",
@@ -682,9 +682,17 @@
         "おかず 100円～"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.529667,
+        "longitude": 139.703842,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "神奈川県川崎市川崎区",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -701,11 +709,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611291/",
           "date": "2026-11-29"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -727,9 +731,17 @@
         "しらすねぎオムレツ（納豆入り） 1,400円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.320156,
+        "longitude": 139.552322,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "神奈川県鎌倉市小町二丁目１０番１０号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -745,11 +757,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611291/",
           "date": "2026-11-29"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -771,9 +779,17 @@
         "豚しょうが焼き 1,100円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.665012,
+        "longitude": 139.773956,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都中央区築地六丁目１２番１０号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -789,11 +805,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611151/",
           "date": "2026-11-15"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -815,9 +827,17 @@
         "アジたたき定食 1,300円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.667896,
+        "longitude": 139.717331,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都港区南青山三丁目２番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -833,11 +853,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611151/",
           "date": "2026-11-15"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -860,9 +876,17 @@
         "ロースハムカツ 980円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.767979,
+        "longitude": 139.66217,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都練馬区北町二丁目３９番２号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -879,11 +903,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611011/",
           "date": "2026-11-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -905,9 +925,17 @@
         "厚焼たまごサンドセット 1100円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.568588,
+        "longitude": 139.722092,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都大田区大森西七丁目７番２０号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -924,11 +952,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202611011/",
           "date": "2026-11-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -954,9 +978,17 @@
         "チャー麺 750円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.516209,
+        "longitude": 139.71405,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "神奈川県川崎市川崎区鋼管通一丁目１８番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -973,11 +1005,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610251/",
           "date": "2026-10-25"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1002,9 +1030,17 @@
         "レバニラ 1,100円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.712364,
+        "longitude": 139.640274,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都杉並区阿佐谷北五丁目４３番１２号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1021,11 +1057,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610251/",
           "date": "2026-10-25"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1049,9 +1081,17 @@
         "鳥すき丼 1,640円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.701012,
+        "longitude": 139.739624,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都新宿区神楽坂三丁目６番地",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1068,11 +1108,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610181/",
           "date": "2026-10-18"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1095,9 +1131,17 @@
         "おばんざい定食 1,800円 ※1日3食限定"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.666412,
+        "longitude": 139.754608,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都港区新橋三丁目２番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1113,11 +1157,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610181/",
           "date": "2026-10-18"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1140,9 +1180,17 @@
         "五分刈りの旦那 270円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.668034,
+        "longitude": 139.747711,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都港区虎ノ門二丁目５番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1158,11 +1206,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/",
           "date": "2026-10-04"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1185,9 +1229,17 @@
         "フジクリーミーのカフェオレ 450円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.666023,
+        "longitude": 139.747604,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都港区虎ノ門三丁目８番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1204,11 +1256,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/",
           "date": "2026-10-04"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1231,9 +1279,17 @@
         "活あなご重 2,200円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.665752,
+        "longitude": 139.750549,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都港区西新橋二丁目３３番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1249,11 +1305,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/",
           "date": "2026-10-04"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1276,9 +1328,17 @@
         "ネパールラム 800円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.618507,
+        "longitude": 139.729782,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都品川区大崎一丁目２０番８号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1295,11 +1355,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/",
           "date": "2026-10-04"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1322,9 +1378,17 @@
         "スペシャル海鮮丼 1,500円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.617058,
+        "longitude": 139.72403,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都品川区西品川三丁目５番２号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1340,11 +1404,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/",
           "date": "2026-10-04"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1366,9 +1426,17 @@
         "古民家の駄菓子屋さん「坂の上の駄菓子屋さん ひまわり」"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.613277,
+        "longitude": 139.727432,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都品川区西品川二丁目１４番１９号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1384,11 +1452,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202610041/",
           "date": "2026-10-04"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1414,9 +1478,17 @@
         "おかず 70円～"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.783104,
+        "longitude": 139.76889,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都足立区谷在家二丁目５番２号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1433,11 +1505,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609271/",
           "date": "2026-09-27"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1460,9 +1528,17 @@
         "雲仙ハムエッグ定食 1,400円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.318047,
+        "longitude": 139.397446,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "神奈川県茅ヶ崎市南湖四丁目２３番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1478,11 +1554,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609271/",
           "date": "2026-09-27"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1506,9 +1578,17 @@
         "チーズドッグ コーヒー630円＋チーズドッグ480円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.708458,
+        "longitude": 139.805511,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都墨田区吾妻橋三丁目１番１０号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1525,11 +1605,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609201/",
           "date": "2026-09-20"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1552,9 +1628,17 @@
         "スペシャルモーニングセット 750円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.682365,
+        "longitude": 139.615631,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都杉並区高井戸東二丁目２６番７号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1571,11 +1655,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609201/",
           "date": "2026-09-20"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1598,9 +1678,17 @@
         "ホットサンド 1,000円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.747871,
+        "longitude": 139.803589,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都足立区千住一丁目３４番１０号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1617,11 +1705,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609131/",
           "date": "2026-09-13"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1644,9 +1728,17 @@
         "とりたま 1,500円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.715778,
+        "longitude": 139.860184,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都葛飾区新小岩一丁目５０番６号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1662,11 +1754,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202609131/",
           "date": "2026-09-13"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1689,9 +1777,17 @@
         "落花糖 324円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.661266,
+        "longitude": 139.756332,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都港区東新橋二丁目１０番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1707,11 +1803,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/",
           "date": "2026-08-30"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1734,9 +1826,17 @@
         "日替わり定食 唐揚げ 1,400円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.664787,
+        "longitude": 139.753448,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都港区新橋四丁目３１番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1752,11 +1852,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/",
           "date": "2026-08-30"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1779,9 +1875,17 @@
         "ACCジュース 600円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.664677,
+        "longitude": 139.753769,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都港区新橋四丁目３０番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1798,11 +1902,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/",
           "date": "2026-08-30"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1825,9 +1925,17 @@
         "ジュレギフト 5個入り 2,268円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.653286,
+        "longitude": 139.722626,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都港区南麻布五丁目１０番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1843,11 +1951,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/",
           "date": "2026-08-30"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1870,9 +1974,17 @@
         "刺身盛り合せ定食 1,400円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.650429,
+        "longitude": 139.720978,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都渋谷区広尾五丁目３番１４号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1888,11 +2000,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608301/",
           "date": "2026-08-30"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1920,9 +2028,17 @@
         "・海苔"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.143768,
+        "longitude": 139.080124,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "神奈川県湯河原町宮上３９８番地",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1938,11 +2054,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202608231/",
           "date": "2026-08-23"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -1965,9 +2077,17 @@
         "真あじ漬丼の具 600円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.665874,
+        "longitude": 139.773743,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都中央区築地七丁目６番７号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -1983,11 +2103,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/",
           "date": "2026-07-19"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2010,9 +2126,17 @@
         "ゆず塩ほたて 600円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.665257,
+        "longitude": 139.771072,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都中央区築地四丁目１３番４号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2028,11 +2152,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/",
           "date": "2026-07-19"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2055,9 +2175,17 @@
         "てんぷら定食 1300円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.664642,
+        "longitude": 139.772354,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都中央区築地六丁目２１番２号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2073,11 +2201,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/",
           "date": "2026-07-19"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2100,9 +2224,17 @@
         "ママの特製 秘伝スタミナジュース 700円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.665501,
+        "longitude": 139.769943,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都中央区築地四丁目９番７号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2119,11 +2251,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/",
           "date": "2026-07-19"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2146,9 +2274,17 @@
         "ショコラテリーヌ 4,320円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.645294,
+        "longitude": 139.733582,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都港区白金一丁目１４番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2164,11 +2300,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/",
           "date": "2026-07-19"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2191,9 +2323,17 @@
         "チリビーンズバーガー 1,800円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.661369,
+        "longitude": 139.727112,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都港区西麻布一丁目２番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2209,11 +2349,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607191/",
           "date": "2026-07-19"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2238,9 +2374,17 @@
         "・オクラとモロヘイヤのお浸し"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 36.790394,
+        "longitude": 138.954102,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "群馬県みなかみ町谷川５２４番地",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2257,11 +2401,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607121/",
           "date": "2026-07-12"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2285,9 +2425,17 @@
         "焼き魚定食 950円 ※7月中に値段変更予定"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.761883,
+        "longitude": 139.829285,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都足立区綾瀬二丁目２９番１号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2303,11 +2451,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607051/",
           "date": "2026-07-05"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2330,9 +2474,17 @@
         "ホットサンド 350円 ※1日10食限定"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.706593,
+        "longitude": 139.584015,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都武蔵野市吉祥寺東町",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2348,11 +2500,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202607051/",
           "date": "2026-07-05"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2375,9 +2523,17 @@
         "5Lメス10尾 2,300円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 42.576401,
+        "longitude": 141.925827,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "北海道むかわ町美幸二丁目４２番地",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2393,11 +2549,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202605101/",
           "date": "2026-05-10"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2419,9 +2571,17 @@
         "干し肉 200g 1,500円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.051369,
+        "longitude": 134.011871,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "岡山県津山市横山５７９番地",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2437,11 +2597,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202605101/",
           "date": "2026-05-10"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2464,9 +2620,17 @@
         "シーラカンス モナカ／6個入（簡易箱入）袋付 2,350円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 38.258808,
+        "longitude": 140.875519,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "宮城県仙台市青葉区一番町二丁目２番３号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2482,11 +2646,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202604261/",
           "date": "2026-04-26"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2508,9 +2668,17 @@
         "ピーナッツチーズサンド 1,300円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.109413,
+        "longitude": 138.857315,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "静岡県沼津市高島本町３番２０号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2526,11 +2694,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202604261/",
           "date": "2026-04-26"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2552,9 +2716,17 @@
         "焼竹の子 500円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 34.998505,
+        "longitude": 135.779587,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "京都府京都市東山区八坂上町",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2570,11 +2742,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603291/",
           "date": "2026-03-29"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2596,9 +2764,17 @@
         "ジャンボおでん 200円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 40.591766,
+        "longitude": 140.49173,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "青森県弘前市城東五丁目２０番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2614,11 +2790,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603291/",
           "date": "2026-03-29"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2640,9 +2812,17 @@
         "とり餅コッコちゃん 500円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.565384,
+        "longitude": 136.830246,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "岐阜県関市武芸川町谷口",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2659,11 +2839,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603291/",
           "date": "2026-03-29"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2685,9 +2861,17 @@
         "ヒラメ豊盃粕漬け 960円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 41.403862,
+        "longitude": 140.882935,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "青森県佐井村佐井",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2703,11 +2887,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603151/",
           "date": "2026-03-15"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2729,9 +2909,17 @@
         "いいだこ京粕漬 648円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.742134,
+        "longitude": 139.257446,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都日の出",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2747,11 +2935,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603151/",
           "date": "2026-03-15"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2773,9 +2957,17 @@
         "【鹿児島県民専用やきにくのたれ】680円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 31.243818,
+        "longitude": 130.645935,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "鹿児島県指宿市大牟礼四丁目１番４号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2791,11 +2983,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603081/",
           "date": "2026-03-08"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2817,9 +3005,17 @@
         "【よろず赤みそだれ】518円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.138287,
+        "longitude": 132.985031,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "島根県奥出雲町下阿井",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2835,11 +3031,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202603081/",
           "date": "2026-03-08"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2863,9 +3055,17 @@
         "煮込み 570円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.600281,
+        "longitude": 139.610168,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "神奈川県川崎市高津区溝口二丁目７番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2881,11 +3081,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202602221/",
           "date": "2026-02-22"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2908,9 +3104,17 @@
         "ぶり大根 1045円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.718372,
+        "longitude": 139.765366,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都文京区根津二丁目１８番２号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2926,11 +3130,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202602221/",
           "date": "2026-02-22"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2953,9 +3153,17 @@
         "和牛肉まん 388円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 33.587658,
+        "longitude": 130.392075,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "福岡県福岡市中央区大名二丁目２番１７号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -2971,11 +3179,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601251/",
           "date": "2026-01-25"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -2997,9 +3201,17 @@
         "カレー肉まん 300円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.64296,
+        "longitude": 139.648575,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都世田谷区世田谷三丁目１番１２号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3015,11 +3227,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601251/",
           "date": "2026-01-25"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3041,7 +3249,11 @@
       "location": {
         "latitude": null,
         "longitude": null,
-        "accuracyMeters": null
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "address_missing"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3055,11 +3267,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601181/",
           "date": "2026-01-18"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "address_missing"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3081,7 +3289,11 @@
       "location": {
         "latitude": null,
         "longitude": null,
-        "accuracyMeters": null
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "address_missing"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3095,11 +3307,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601181/",
           "date": "2026-01-18"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "address_missing"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3121,7 +3329,11 @@
       "location": {
         "latitude": null,
         "longitude": null,
-        "accuracyMeters": null
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "address_missing"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3135,11 +3347,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601181/",
           "date": "2026-01-18"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "address_missing"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3162,9 +3370,17 @@
         "厚切りベーコン＆じゅわっとメイプル 590円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.681305,
+        "longitude": 139.82663,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都江東区北砂二丁目１７番１号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3180,11 +3396,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601111/",
           "date": "2026-01-11"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3206,9 +3418,17 @@
         "カヤトーストセット 950円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.676849,
+        "longitude": 139.76387,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "東京都千代田区丸の内三丁目５番",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3224,11 +3444,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601111/",
           "date": "2026-01-11"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3251,9 +3467,17 @@
         "【うな重】6,600円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.784618,
+        "longitude": 140.3172,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "千葉県成田市仲町３５９番地",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3269,11 +3493,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3296,9 +3516,17 @@
         "【ピーナッツあべかわもち】1,200円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.783443,
+        "longitude": 140.316879,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "千葉県成田市仲町３８６番地",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3314,11 +3542,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3341,9 +3565,17 @@
         "【蕎麦屋が作る渾身のカレーパン】300円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.78389,
+        "longitude": 140.316467,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "千葉県成田市仲町３７６番地",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3360,11 +3592,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3387,9 +3615,17 @@
         "【豚ロースの酒粕漬け】1,140円 ※1パック2枚入り"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.784664,
+        "longitude": 140.318848,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "千葉県成田市本町３３８番地",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3405,11 +3641,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3432,9 +3664,17 @@
         "【鉄砲不動漬け】750円 ※中辛1本入り"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.783443,
+        "longitude": 140.316879,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "千葉県成田市仲町３８１番地",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3450,11 +3690,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3477,9 +3713,17 @@
         "【ゆばそば】1,100円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 36.755642,
+        "longitude": 139.596725,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "栃木県日光市安川町１０番８号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3495,11 +3739,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3522,9 +3762,17 @@
         "【饅頭ぜんざい】1,320円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 36.754658,
+        "longitude": 139.602112,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "栃木県日光市山内２３６６番地",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3540,11 +3788,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3567,9 +3811,17 @@
         "【宮前だんご】500円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 36.751476,
+        "longitude": 139.607849,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "栃木県日光市中鉢石町",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3585,11 +3837,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3612,9 +3860,17 @@
         "【ビーフシチュー】2,700円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 36.756691,
+        "longitude": 139.602737,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "approximate",
+          "coordinatePrecision": "administrative_area_or_partial_address",
+          "matchedAddress": "栃木県日光市山内２３３９番地",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3631,11 +3887,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3658,9 +3910,17 @@
         "【竹川包煉羊羹】2,700円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 36.75058,
+        "longitude": 139.610443,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "栃木県日光市下鉢石町７９９番地",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3676,11 +3936,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3703,9 +3959,17 @@
         "【肉入り焼きそば】500円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.757046,
+        "longitude": 139.875626,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都葛飾区柴又四丁目８番１６号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3721,11 +3985,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3748,9 +4008,17 @@
         "【えび天重】2,800円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.758156,
+        "longitude": 139.877274,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都葛飾区柴又七丁目６番１６号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3766,11 +4034,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3793,9 +4057,17 @@
         "【ラーメン】800円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.757751,
+        "longitude": 139.87674,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都葛飾区柴又七丁目７番５号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3811,11 +4083,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3838,9 +4106,17 @@
         "【草団子12粒】650円 ※冷凍"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.758076,
+        "longitude": 139.877304,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都葛飾区柴又七丁目７番９号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3856,11 +4132,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     },
     {
@@ -3883,9 +4155,17 @@
         "【瑞松50】5,400円"
       ],
       "location": {
-        "latitude": null,
-        "longitude": null,
-        "accuracyMeters": null
+        "latitude": 35.757984,
+        "longitude": 139.876999,
+        "accuracyMeters": null,
+        "geocoding": {
+          "provider": "GSI AddressSearch",
+          "status": "candidate",
+          "coordinatePrecision": "numbered_address_match",
+          "matchedAddress": "東京都葛飾区柴又七丁目６番１８号",
+          "addressCode": "",
+          "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）"
+        }
       },
       "osm": {
         "elementType": null,
@@ -3901,11 +4181,7 @@
           "url": "https://www.tbs.co.jp/sekkaku-h/archive/202601011/",
           "date": "2026-01-01"
         },
-        "addressVerification": "published_by_tbs_unverified",
-        "geocoding": {
-          "provider": "Nominatim",
-          "status": "pending"
-        }
+        "addressVerification": "published_by_tbs_unverified"
       }
     }
   ]

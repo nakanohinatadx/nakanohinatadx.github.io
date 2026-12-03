@@ -15,10 +15,10 @@ git pull --ff-only origin main
 
 The repository is [nakanohinatadx.github.io](https://github.com/nakanohinatadx/nakanohinatadx.github.io). Review `AGENTS.md` for project-specific development and verification guidance.
 
-The Banana Gourmet feature is `08_banana_gourmetmap.html`; its local 2026 archive catalog is `dB/banana_gourmet_2026.json`. The catalog retains TBS episode sources and project labels. Its address geocodes are candidates for map display and require verification before being treated as exact shop locations or OSM features.
+The Banana Gourmet feature is `08_banana_gourmetmap.html`; its local 2026 archive catalog is `dB/banana_gourmet_2026.json`. The catalog retains TBS episode sources and project labels. GSI address-search results are provisional coordinate candidates; they require verification before being treated as exact shop locations or OSM features.
 
 Refresh the static catalog from the official TBS archive with:
 
 ```powershell
-py -3 build_banana_gourmet_2026.py
+py -3 build_banana_gourmet_2026.py --geocode
 ```

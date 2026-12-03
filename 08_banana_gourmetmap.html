@@ -43,12 +43,12 @@
     </aside>
     <section class="map-wrap" aria-label="OpenStreetMap地図">
       <div id="map"></div>
-      <div class="map-note">公開住所からOSM座標を確認できた記録のみピンを表示します。未解決の住所は各記録の「OpenStreetMapで検索」から確認できます。</div>
+      <div class="map-note">住所番号まで一致した座標候補だけピンで表示します。ピンも店舗位置の確定ではありません。町域のみの候補は「OpenStreetMapで検索」から確認できます。</div>
     </section>
   </main>
   <footer>
     データ出典：<a href="https://www.tbs.co.jp/sekkaku-h/archive/2026.html" target="_blank" rel="noopener">TBSテレビ 2026年これまでの放送</a>。住所・料理・価格は放送時点の掲載情報です。<br>
-    地図 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>。地図候補の座標はNominatim検索結果で、店舗の正確な位置やOSMへの登録を示すものではありません。
+    住所座標候補：<a href="https://msearch.gsi.go.jp/address-search/AddressSearch" target="_blank" rel="noopener">国土地理院 住所検索サービス</a>（<a href="https://web2.gsi.go.jp/kikakuchousei/kikakuchousei40182.html" target="_blank" rel="noopener">国土地理院コンテンツ利用規約</a>に基づき出典を表示）。地図 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>。候補座標は店舗位置の確定やOSMへの登録を示すものではありません。
   </footer>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script>
@@ -87,7 +87,7 @@
     }
     function drawMarkers(records) {
       markers.clearLayers();
-      records.filter(r => Number.isFinite(r.location?.latitude) && Number.isFinite(r.location?.longitude)).forEach(record => {
+      records.filter(r => r.location?.geocoding?.status === 'candidate' && Number.isFinite(r.location?.latitude) && Number.isFinite(r.location?.longitude)).forEach(record => {
         L.marker([record.location.latitude, record.location.longitude]).bindPopup(popupHtml(record)).addTo(markers);
       });
       const points = markers.getLayers();
@@ -96,7 +96,7 @@
     function render() {
       const records = visibleRecords();
       const episodes = visibleEpisodes();
-      const mapped = records.filter(r => Number.isFinite(r.location?.latitude) && Number.isFinite(r.location?.longitude)).length;
+      const mapped = records.filter(r => r.location?.geocoding?.status === 'candidate' && Number.isFinite(r.location?.latitude) && Number.isFinite(r.location?.longitude)).length;
       $('episode-count').textContent = `放送 ${episodes.length} 回`;
       $('record-count').textContent = `紹介 ${records.length} 件`;
       $('mapped-count').textContent = `地図候補 ${mapped} 件`;
@@ -105,7 +105,7 @@
         return `<article class="card ${record.id === activeId ? 'active' : ''}" data-id="${safe(record.id)}">
           <div class="sub">${safe(record.episode.date)} · ${safe(record.programProject.label)}</div><h2>${safe(record.name)}</h2>
           ${details.map(line => `<p>${safe(line)}</p>`).join('')}
-          ${record.address ? `<p class="address">${safe(record.address)}</p>` : '<p class="status">住所は放送ページに掲載されていません</p>'}
+          ${record.address ? `<p class="address">${safe(record.address)}</p><p class="status">${record.location?.geocoding?.status === 'candidate' ? '住所番号一致の座標候補（店舗位置は未確認）' : record.location?.geocoding?.status === 'approximate' ? '町域のみ一致する座標候補（ピンは表示しません）' : '地図座標が未解決です'}</p>` : '<p class="status">住所は放送ページに掲載されていません</p>'}
           <details><summary>放送で紹介された料理・商品</summary><p>${(catalog.episodes.find(ep => ep.id === record.episode.id)?.featuredItems || []).map(safe).join('<br>')}</p><a href="${safe(record.episode.url)}" target="_blank" rel="noopener">TBSの放送ページ ↗</a></details>
           <a href="${osmSearch(record)}" target="_blank" rel="noopener">OpenStreetMapで検索 ↗</a>
         </article>`;
@@ -117,7 +117,7 @@
         if (event.target.closest('a')) return;
         activeId = card.dataset.id;
         const record = catalog.records.find(r => r.id === activeId);
-        if (Number.isFinite(record.location?.latitude) && Number.isFinite(record.location?.longitude)) {
+        if (record.location?.geocoding?.status === 'candidate' && Number.isFinite(record.location?.latitude) && Number.isFinite(record.location?.longitude)) {
           map.setView([record.location.latitude, record.location.longitude], 15);
           markers.eachLayer(marker => { if (marker.getLatLng().lat === record.location.latitude && marker.getLatLng().lng === record.location.longitude) marker.openPopup(); });
         } else {

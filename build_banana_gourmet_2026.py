@@ -13,6 +13,7 @@ import hashlib
 import json
 import re
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
@@ -164,7 +165,8 @@ def extract_venues(episode: dict, content: list[str]) -> list[dict]:
             "episode": {"id": episode["id"], "date": episode["date"], "url": episode["url"]},
             "address": address,
             "featuredText": details,
-            "location": {"latitude": None, "longitude": None, "accuracyMeters": None},
+            "location": {"latitude": None, "longitude": None, "accuracyMeters": None,
+                         "geocoding": {"provider": "GSI AddressSearch", "status": "pending" if address else "address_missing"}},
             "osm": {
                 "elementType": None,
                 "elementId": None,
@@ -172,10 +174,43 @@ def extract_venues(episode: dict, content: list[str]) -> list[dict]:
                 "candidateTags": tags,
                 "source": {"publisher": "TBS Television", "url": episode["url"], "date": episode["date"]},
                 "addressVerification": "published_by_tbs_unverified",
-                "geocoding": {"provider": "Nominatim", "status": "pending" if address else "address_missing"},
             },
         })
     return rows
+
+
+def address_numbers(value: str) -> list[int]:
+    normalized = unicodedata.normalize("NFKC", value)
+    groups = re.findall(r"\d+|[〇零一二三四五六七八九十百千]+", normalized)
+    digits = {"〇": 0, "零": 0, "一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9}
+    result = []
+    for group in groups:
+        if group.isdigit():
+            result.append(int(group))
+            continue
+        total = current = 0
+        for char in group:
+            if char in digits:
+                current = digits[char]
+            elif char == "十":
+                total += (current or 1) * 10
+                current = 0
+            elif char == "百":
+                total += (current or 1) * 100
+                current = 0
+            elif char == "千":
+                total += (current or 1) * 1000
+                current = 0
+        result.append(total + current)
+    return result
+
+
+def address_number_match(address: str, matched: str | None) -> bool:
+    expected = address_numbers(address)
+    actual = address_numbers(matched or "")
+    if not expected or len(actual) < len(expected):
+        return False
+    return any(actual[i:i + len(expected)] == expected for i in range(len(actual) - len(expected) + 1))
 
 
 def geocode(records: list[dict]) -> None:
@@ -185,41 +220,40 @@ def geocode(records: list[dict]) -> None:
             continue
         address = record["address"]
         if address in cache:
-            result = cache[address]
-            record["location"].update(result["location"])
-            record["osm"]["geocoding"].update(result["geocoding"])
+            record["location"].update(cache[address])
             continue
-        query = urllib.parse.urlencode({"q": address + ", Japan", "format": "jsonv2", "limit": 1})
-        url = "https://nominatim.openstreetmap.org/search?" + query
+        query = urllib.parse.urlencode({"q": address})
+        url = "https://msearch.gsi.go.jp/address-search/AddressSearch?" + query
         try:
-            request = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ja,en"})
+            request = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
             with urllib.request.urlopen(request, timeout=30) as response:
                 hits = json.loads(response.read().decode("utf-8"))
             if hits:
                 hit = hits[0]
-                record["location"].update({"latitude": float(hit["lat"]), "longitude": float(hit["lon"])})
-                record["osm"]["geocoding"].update({
-                    "status": "candidate",
-                    "displayName": hit.get("display_name"),
-                    "osmType": hit.get("osm_type"),
-                    "osmId": hit.get("osm_id"),
-                    "resultClass": hit.get("class"),
-                    "resultType": hit.get("type"),
-                    "attribution": "© OpenStreetMap contributors",
+                longitude, latitude = hit["geometry"]["coordinates"]
+                matched_address = hit.get("properties", {}).get("title")
+                exact_address = address_number_match(address, matched_address)
+                record["location"].update({"latitude": float(latitude), "longitude": float(longitude)})
+                record["location"]["geocoding"].update({
+                    "status": "candidate" if exact_address else "approximate",
+                    "coordinatePrecision": "numbered_address_match" if exact_address else "administrative_area_or_partial_address",
+                    "matchedAddress": matched_address,
+                    "addressCode": hit.get("properties", {}).get("addressCode"),
+                    "attribution": "出典：国土地理院 住所検索サービス（GSI AddressSearch）",
                 })
-                cache[address] = {"location": dict(record["location"]), "geocoding": dict(record["osm"]["geocoding"])}
+                cache[address] = dict(record["location"])
             else:
-                record["osm"]["geocoding"]["status"] = "not_found"
-                cache[address] = {"location": dict(record["location"]), "geocoding": dict(record["osm"]["geocoding"])}
+                record["location"]["geocoding"]["status"] = "not_found"
+                cache[address] = dict(record["location"])
         except Exception as exc:
-            record["osm"]["geocoding"].update({"status": "error", "message": str(exc)[:180]})
-            cache[address] = {"location": dict(record["location"]), "geocoding": dict(record["osm"]["geocoding"])}
-        time.sleep(1.1)
+            record["location"]["geocoding"].update({"status": "error", "message": str(exc)[:180]})
+            cache[address] = dict(record["location"])
+        time.sleep(0.35)
 
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--geocode", action="store_true", help="look up exact published addresses via public Nominatim")
+    parser.add_argument("--geocode", action="store_true", help="look up published addresses via GSI AddressSearch")
     args = parser.parse_args()
     index_source = fetch(BASE + "2026.html")
     episodes = archive_index(index_source)
@@ -244,7 +278,7 @@ def main():
         "program": "バナナマンの早起きせっかくグルメ！！",
         "year": 2026,
         "source": {"archiveUrl": BASE + "2026.html", "publisher": "TBS Television", "retrievedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())},
-        "osmUsage": "OSM candidate tags and Nominatim coordinates are research metadata only. Verify each place and follow OpenStreetMap attribution and licensing before reuse; this catalog does not edit OSM.",
+        "osmUsage": "Suggested OSM tags and GSI address-search coordinates are research metadata only. Verify each place and follow OpenStreetMap and GSI attribution/usage terms before reuse; this catalog does not edit OSM.",
         "episodes": episodes,
         "records": records,
     }
